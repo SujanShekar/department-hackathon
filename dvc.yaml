@@ -1,0 +1,36 @@
+stages:
+  generate_data:
+    cmd: python -m poshanai.data.synthetic --persons 250 --days 112 --seed 42
+    deps:
+      - src/poshanai/data/synthetic.py
+      - data/raw/INDB.xlsx
+    outs:
+      - data/processed/daily_panel.parquet
+      - data/processed/poshanai.db
+
+  train_regression:
+    cmd: python -m poshanai.models.train_regression
+    deps:
+      - src/poshanai/models/train_regression.py
+      - src/poshanai/models/features.py
+      - data/processed/daily_panel.parquet
+    outs:
+      - models_artifacts/regression_summary.json
+
+  train_classification:
+    cmd: python -m poshanai.models.train_classification
+    deps:
+      - src/poshanai/models/train_classification.py
+      - src/poshanai/models/features.py
+      - data/processed/daily_panel.parquet
+    outs:
+      - models_artifacts/classification_summary.json
+
+  train_clustering:
+    cmd: python -m poshanai.models.train_clustering
+    deps:
+      - src/poshanai/models/train_clustering.py
+      - src/poshanai/models/features.py
+      - data/processed/daily_panel.parquet
+    outs:
+      - models_artifacts/clustering_summary.json

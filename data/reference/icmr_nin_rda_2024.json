@@ -1,0 +1,50 @@
+{
+  "source": "ICMR-NIN Nutrient Requirements for Indians: RDA and EAR (2020, updated summary 2024) & FSSAI Direction under Section 16(5)",
+  "reference_population": {
+    "man_age_years": "19-39",
+    "man_weight_kg": 65.0,
+    "woman_age_years": "19-39",
+    "woman_weight_kg": 55.0
+  },
+  "protein_g_per_kg": {
+    "ear": 0.66,
+    "rda": 0.83
+  },
+  "fibre_g_per_2000_kcal": 30.0,
+  "adult_male": {
+    "energy_kcal": {
+      "sedentary": 2110,
+      "moderate": 2710,
+      "heavy": 3470
+    },
+    "protein_g_rda_ref": 54.0,
+    "protein_g_ear_ref": 42.9,
+    "visible_fat_g_limit": {
+      "sedentary": 30,
+      "moderate": 40,
+      "heavy": 50
+    },
+    "calcium_mg": 1000.0,
+    "iron_mg": 19.0,
+    "zinc_mg": 17.0,
+    "vitc_mg": 80.0
+  },
+  "adult_female": {
+    "energy_kcal": {
+      "sedentary": 1660,
+      "moderate": 2130,
+      "heavy": 2720
+    },
+    "protein_g_rda_ref": 45.7,
+    "protein_g_ear_ref": 36.3,
+    "visible_fat_g_limit": {
+      "sedentary": 20,
+      "moderate": 30,
+      "heavy": 40
+    },
+    "calcium_mg": 1000.0,
+    "iron_mg": 29.0,
+    "zinc_mg": 13.2,
+    "vitc_mg": 80.0
+  }
+}

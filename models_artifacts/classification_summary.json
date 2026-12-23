@@ -1,0 +1,8 @@
+{
+  "best_model": "random_forest",
+  "artifact_path": "C:\\Users\\Sujan Shekar\\Desktop\\department hackathon\\models_artifacts\\weight_class_12w_random_forest.joblib",
+  "val_accuracy": 0.8421,
+  "val_macro_f1": 0.8381,
+  "test_accuracy": 0.8649,
+  "test_macro_f1": 0.854
+}

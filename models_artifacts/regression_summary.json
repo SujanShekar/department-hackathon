@@ -1,0 +1,29 @@
+{
+  "4": {
+    "best_model": "linear_regression",
+    "artifact_path": "C:\\Users\\Sujan Shekar\\Desktop\\department hackathon\\models_artifacts\\weight_4w_linear_regression.joblib",
+    "val_mae": 0.309,
+    "test_mae": 0.313,
+    "test_rmse": 0.372,
+    "test_r2": 0.9987,
+    "q90_half_width_kg": 0.68
+  },
+  "8": {
+    "best_model": "linear_regression",
+    "artifact_path": "C:\\Users\\Sujan Shekar\\Desktop\\department hackathon\\models_artifacts\\weight_8w_linear_regression.joblib",
+    "val_mae": 0.522,
+    "test_mae": 0.421,
+    "test_rmse": 0.511,
+    "test_r2": 0.9975,
+    "q90_half_width_kg": 0.95
+  },
+  "12": {
+    "best_model": "linear_regression",
+    "artifact_path": "C:\\Users\\Sujan Shekar\\Desktop\\department hackathon\\models_artifacts\\weight_12w_linear_regression.joblib",
+    "val_mae": 0.678,
+    "test_mae": 0.576,
+    "test_rmse": 0.701,
+    "test_r2": 0.9954,
+    "q90_half_width_kg": 1.34
+  }
+}

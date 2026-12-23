@@ -1,0 +1,46 @@
+{
+  "best_k": 3,
+  "k_evaluations": [
+    {
+      "k": 2,
+      "silhouette": 0.2574,
+      "davies_bouldin": 1.4426
+    },
+    {
+      "k": 3,
+      "silhouette": 0.235,
+      "davies_bouldin": 1.4528
+    },
+    {
+      "k": 4,
+      "silhouette": 0.2091,
+      "davies_bouldin": 1.4229
+    },
+    {
+      "k": 5,
+      "silhouette": 0.203,
+      "davies_bouldin": 1.4111
+    },
+    {
+      "k": 6,
+      "silhouette": 0.1867,
+      "davies_bouldin": 1.4327
+    },
+    {
+      "k": 7,
+      "silhouette": 0.1898,
+      "davies_bouldin": 1.4524
+    },
+    {
+      "k": 8,
+      "silhouette": 0.1904,
+      "davies_bouldin": 1.3541
+    }
+  ],
+  "cluster_descriptions": {
+    "0": "Sedentary / low-workout pattern with higher-calorie, higher-protein intake (~2455 kcal/day, 65 g protein, 6237 steps/day, 8.9 h sedentary).",
+    "1": "Sedentary / low-workout pattern with moderate/lower-calorie, lower-protein intake (~1744 kcal/day, 45 g protein, 5798 steps/day, 8.6 h sedentary).",
+    "2": "Active (regular workouts & higher steps) pattern with higher-calorie, higher-protein intake (~2229 kcal/day, 57 g protein, 9948 steps/day, 5.5 h sedentary)."
+  },
+  "artifact_path": "C:\\Users\\Sujan Shekar\\Desktop\\department hackathon\\models_artifacts\\diet_activity_kmeans.joblib"
+}
