@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env*
+!.env.example
+__pycache__/
+.venv/
+.playwright-mcp/
+*.log
+.pytest_cache/
+playwright-report/
+test-results/
+*.tsbuildinfo
+

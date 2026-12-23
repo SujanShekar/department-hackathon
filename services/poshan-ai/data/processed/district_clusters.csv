@@ -1,0 +1,707 @@
+geo_key,state,district,cluster_id,child_stunting_pct,child_wasting_pct,child_anaemia_pct,women_bmi_below_normal_pct,women_overweight_obese_pct,improved_sanitation_pct
+andaman_nicobar_island__nicobar,Andaman & Nicobar Island,Nicobar,0,21.6,15.7,37.7,8.2,39.1,83.5
+andaman_nicobar_island__north_middle_andaman,Andaman & Nicobar Island,North & Middle Andaman,-1,27.0,27.0,30.4,8.6,35.9,86.4
+andaman_nicobar_island__south_andaman,Andaman & Nicobar Island,South Andaman,0,21.1,12.6,43.4,10.0,39.0,89.3
+andhra_pradesh__anantapur,Andhra Pradesh,Anantapur,2,36.0,19.3,55.8,21.9,29.3,71.3
+andhra_pradesh__chittoor,Andhra Pradesh,Chittoor,0,27.1,14.8,54.9,20.1,33.4,74.6
+andhra_pradesh__east_godavari,Andhra Pradesh,East Godavari,0,23.1,14.3,66.8,10.2,44.4,77.7
+andhra_pradesh__guntur,Andhra Pradesh,Guntur,0,23.8,17.8,59.3,9.6,46.4,83.4
+andhra_pradesh__krishna,Andhra Pradesh,Krishna,0,29.8,14.3,65.7,10.5,40.6,79.1
+andhra_pradesh__kurnool,Andhra Pradesh,Kurnool,2,50.5,16.7,70.8,20.6,29.0,73.5
+andhra_pradesh__prakasam,Andhra Pradesh,Prakasam,0,22.6,8.7,62.6,14.4,39.5,78.4
+andhra_pradesh__sri_potti_sriramulu_nellore,Andhra Pradesh,Sri Potti Sriramulu Nellore,0,29.2,17.2,67.5,15.2,39.5,81.8
+andhra_pradesh__srikakulam,Andhra Pradesh,Srikakulam,0,19.7,19.5,59.6,13.8,27.2,71.6
+andhra_pradesh__visakhapatnam,Andhra Pradesh,Visakhapatnam,2,31.0,21.5,72.6,17.4,23.8,77.8
+andhra_pradesh__vizianagaram,Andhra Pradesh,Vizianagaram,2,36.4,19.2,66.7,16.9,28.8,61.7
+andhra_pradesh__west_godavari,Andhra Pradesh,West Godavari,0,31.4,11.7,62.3,10.1,45.3,80.8
+andhra_pradesh__y_s_r,Andhra Pradesh,Y.S.R.,0,34.4,14.1,60.6,15.9,33.9,85.4
+arunachal_pradesh__anjaw,Arunachal Pradesh,Anjaw,0,23.6,14.3,57.1,2.4,22.8,86.8
+arunachal_pradesh__changlang,Arunachal Pradesh,Changlang,0,26.3,16.3,65.3,10.5,17.1,82.3
+arunachal_pradesh__dibang_valley,Arunachal Pradesh,Dibang Valley,0,16.9,18.1,88.6,3.8,21.7,95.0
+arunachal_pradesh__east_kameng,Arunachal Pradesh,East Kameng,0,35.7,15.8,51.7,4.8,19.6,75.6
+arunachal_pradesh__east_siang,Arunachal Pradesh,East Siang,0,24.6,8.6,51.5,6.8,27.9,83.9
+arunachal_pradesh__kra_daadi,Arunachal Pradesh,Kra Daadi,0,28.8,9.4,62.0,2.0,29.8,89.3
+arunachal_pradesh__kurung_kumey,Arunachal Pradesh,Kurung Kumey,0,29.2,15.1,62.4,2.7,23.3,78.3
+arunachal_pradesh__lohit,Arunachal Pradesh,Lohit,0,24.5,12.7,52.5,8.0,30.9,83.7
+arunachal_pradesh__longding,Arunachal Pradesh,Longding,-1,15.8,20.6,38.4,4.0,13.7,83.5
+arunachal_pradesh__lower_dibang_valley,Arunachal Pradesh,Lower Dibang Valley,0,14.3,7.6,51.5,4.1,16.8,89.9
+arunachal_pradesh__lower_subansiri,Arunachal Pradesh,Lower Subansiri,0,30.7,11.5,52.4,4.3,23.2,82.8
+arunachal_pradesh__namsai,Arunachal Pradesh,Namsai,0,28.7,12.4,59.2,12.8,18.0,75.1
+arunachal_pradesh__papum_pare,Arunachal Pradesh,Papum Pare,0,29.7,9.0,53.4,5.3,31.1,75.7
+arunachal_pradesh__siang,Arunachal Pradesh,Siang,-1,21.3,12.1,24.9,6.5,15.8,91.2
+arunachal_pradesh__tawang,Arunachal Pradesh,Tawang,-1,30.4,7.1,89.6,1.2,35.4,81.7
+arunachal_pradesh__tirap,Arunachal Pradesh,Tirap,0,38.6,13.8,48.4,5.5,28.3,86.7
+arunachal_pradesh__upper_siang,Arunachal Pradesh,Upper Siang,0,30.4,12.5,51.0,2.4,27.3,91.8
+arunachal_pradesh__upper_subansiri,Arunachal Pradesh,Upper Subansiri,0,36.8,12.2,60.4,2.8,25.0,80.9
+arunachal_pradesh__west_kameng,Arunachal Pradesh,West Kameng,0,24.2,23.2,66.6,1.9,25.7,88.9
+arunachal_pradesh__west_siang,Arunachal Pradesh,West Siang,0,24.5,15.1,45.6,4.4,27.4,87.7
+assam__baksa,Assam,Baksa,2,41.2,17.0,78.6,15.1,18.8,68.9
+assam__barpeta,Assam,Barpeta,2,29.8,19.5,63.5,14.6,16.6,63.7
+assam__biswanath,Assam,Biswanath,1,42.7,27.1,79.8,22.0,10.6,76.6
+assam__bongaigaon,Assam,Bongaigaon,2,46.2,20.2,77.2,13.1,16.9,72.5
+assam__cachar,Assam,Cachar,2,28.7,30.7,61.8,19.7,9.1,57.6
+assam__charaideo,Assam,Charaideo,1,39.0,23.5,69.7,24.7,10.3,75.9
+assam__chirang,Assam,Chirang,2,42.7,19.5,70.4,17.2,13.3,77.1
+assam__darrang,Assam,Darrang,1,42.0,27.0,66.8,17.4,13.3,67.9
+assam__dhemaji,Assam,Dhemaji,2,37.2,18.3,73.1,12.1,15.6,70.8
+assam__dhubri,Assam,Dhubri,1,48.5,21.5,73.1,22.2,12.4,61.8
+assam__dibrugarh,Assam,Dibrugarh,2,27.3,20.6,66.4,20.3,20.9,75.3
+assam__dima_hasao,Assam,Dima Hasao,2,30.6,23.6,73.1,10.0,16.2,83.8
+assam__goalpara,Assam,Goalpara,2,38.9,24.3,60.7,12.2,15.3,75.3
+assam__golaghat,Assam,Golaghat,2,26.3,19.2,75.1,25.1,16.0,73.1
+assam__hailakandi,Assam,Hailakandi,1,42.9,22.2,59.5,25.7,10.9,60.0
+assam__hojai,Assam,Hojai,2,39.3,12.7,56.8,19.3,20.1,63.1
+assam__jorhat,Assam,Jorhat,2,38.7,15.5,74.1,22.5,19.9,80.4
+assam__kamrup,Assam,Kamrup,2,22.6,14.8,72.9,12.9,23.5,68.7
+assam__kamrup_metropolitan,Assam,Kamrup Metropolitan,2,25.4,18.2,80.4,12.6,21.3,65.2
+assam__karbi_anglong,Assam,Karbi Anglong,2,31.6,17.2,67.5,10.0,15.7,75.2
+assam__karimganj,Assam,Karimganj,-1,29.1,48.0,64.1,17.8,6.6,61.5
+assam__kokrajhar,Assam,Kokrajhar,2,34.6,20.5,74.7,10.6,13.7,72.2
+assam__lakhimpur,Assam,Lakhimpur,2,38.5,18.2,69.3,17.3,12.4,74.2
+assam__majuli,Assam,Majuli,2,35.4,14.1,73.0,18.0,14.4,65.6
+assam__morigaon,Assam,Morigaon,2,43.2,16.1,53.3,15.0,14.2,62.3
+assam__nagaon,Assam,Nagaon,1,38.9,19.4,68.6,21.5,13.2,66.1
+assam__nalbari,Assam,Nalbari,2,27.5,15.4,71.0,16.4,21.8,68.1
+assam__sivasagar,Assam,Sivasagar,2,26.1,21.1,67.5,20.5,21.5,82.3
+assam__sonitpur,Assam,Sonitpur,2,36.7,13.1,69.4,21.4,13.1,72.2
+assam__south_salmara_mancachar,Assam,South Salmara Mancachar,1,38.9,18.2,69.6,11.9,8.5,59.0
+assam__tinsukia,Assam,Tinsukia,2,32.8,21.5,66.4,17.6,16.9,66.7
+assam__udalguri,Assam,Udalguri,2,33.8,21.3,77.6,16.1,14.0,73.8
+assam__west_karbi_anglong,Assam,West Karbi Anglong,2,40.9,23.2,79.0,13.1,9.4,76.7
+bihar__araria,Bihar,Araria,1,49.9,23.9,75.8,30.4,9.9,32.2
+bihar__arwal,Bihar,Arwal,-1,45.6,36.8,65.8,31.9,12.4,43.4
+bihar__aurangabad,Bihar,Aurangabad,1,41.2,32.9,68.4,25.8,10.0,47.1
+bihar__banka,Bihar,Banka,1,46.7,26.9,77.8,23.8,13.4,38.2
+bihar__begusarai,Bihar,Begusarai,1,37.8,21.0,74.5,26.0,17.6,62.2
+bihar__bhagalpur,Bihar,Bhagalpur,1,40.0,21.2,78.7,22.9,19.4,60.9
+bihar__bhojpur,Bihar,Bhojpur,1,40.7,31.3,67.7,23.1,20.8,45.9
+bihar__buxar,Bihar,Buxar,1,39.6,33.2,68.3,21.1,16.6,52.4
+bihar__darbhanga,Bihar,Darbhanga,1,45.4,19.3,68.9,25.6,13.4,48.7
+bihar__gaya,Bihar,Gaya,1,47.4,24.3,76.7,26.8,10.8,44.4
+bihar__gopalganj,Bihar,Gopalganj,2,34.2,21.5,56.1,22.7,17.9,60.1
+bihar__jamui,Bihar,Jamui,1,43.0,19.4,81.9,31.0,12.7,37.6
+bihar__jehanabad,Bihar,Jehanabad,1,41.3,36.6,61.9,27.2,14.3,45.5
+bihar__kaimur_bhabua,Bihar,Kaimur (Bhabua),1,44.1,27.3,71.4,25.6,11.8,59.1
+bihar__katihar,Bihar,Katihar,1,43.9,23.5,65.6,26.4,13.1,44.6
+bihar__khagaria,Bihar,Khagaria,1,34.8,25.3,67.1,24.7,18.1,65.0
+bihar__kishanganj,Bihar,Kishanganj,1,38.8,23.9,67.5,29.1,11.6,52.4
+bihar__lakhisarai,Bihar,Lakhisarai,1,42.7,25.6,77.2,25.3,16.2,51.6
+bihar__madhepura,Bihar,Madhepura,1,46.3,20.6,67.7,32.0,12.9,34.6
+bihar__madhubani,Bihar,Madhubani,1,43.3,17.1,71.0,25.1,13.7,38.2
+bihar__munger,Bihar,Munger,1,35.5,26.7,74.3,23.7,20.9,62.8
+bihar__muzaffarpur,Bihar,Muzaffarpur,1,42.6,19.9,64.6,25.2,16.5,55.2
+bihar__nalanda,Bihar,Nalanda,1,42.6,27.8,80.3,23.8,16.0,52.5
+bihar__nawada,Bihar,Nawada,1,49.4,18.2,73.3,28.4,15.7,47.9
+bihar__pashchim_champaran,Bihar,Pashchim Champaran,1,43.5,13.2,61.6,24.6,20.6,43.3
+bihar__patna,Bihar,Patna,2,34.5,27.5,65.4,22.6,21.5,61.0
+bihar__purba_champaran,Bihar,Purba Champaran,1,49.1,16.8,61.0,23.4,16.3,48.3
+bihar__purnia,Bihar,Purnia,1,43.5,25.8,68.0,31.4,14.4,35.6
+bihar__rohtas,Bihar,Rohtas,1,40.0,31.8,70.3,22.9,19.8,69.0
+bihar__saharsa,Bihar,Saharsa,1,47.8,20.5,69.3,31.0,12.8,40.5
+bihar__samastipur,Bihar,Samastipur,1,44.0,21.3,67.2,26.7,15.2,48.8
+bihar__saran,Bihar,Saran,1,39.7,28.8,69.8,22.1,19.1,37.2
+bihar__sheikhpura,Bihar,Sheikhpura,1,53.6,16.3,80.1,24.1,13.3,54.2
+bihar__sheohar,Bihar,Sheohar,1,34.4,35.4,73.1,20.0,7.6,57.9
+bihar__sitamarhi,Bihar,Sitamarhi,1,54.2,16.2,70.0,31.8,13.9,50.7
+bihar__siwan,Bihar,Siwan,2,36.7,18.2,63.9,18.1,23.3,47.7
+bihar__supaul,Bihar,Supaul,1,42.3,25.8,63.6,30.9,9.4,50.7
+bihar__vaishali,Bihar,Vaishali,1,38.3,19.6,77.1,26.1,16.9,52.6
+chandigarh__chandigarh,Chandigarh,Chandigarh,0,25.3,8.4,54.6,13.0,44.0,85.0
+chhattisgarh__balod,Chhattisgarh,Balod,2,33.6,15.1,68.3,18.8,12.2,83.8
+chhattisgarh__baloda_bazar,Chhattisgarh,Baloda Bazar,2,40.9,19.4,67.8,19.4,14.7,78.9
+chhattisgarh__balrampur,Chhattisgarh,Balrampur,1,35.1,23.0,50.1,28.7,9.9,57.3
+chhattisgarh__bastar,Chhattisgarh,Bastar,1,48.1,20.4,80.7,34.9,8.7,61.0
+chhattisgarh__bemetara,Chhattisgarh,Bemetara,2,38.4,16.4,61.8,21.0,14.9,80.5
+chhattisgarh__bijapur,Chhattisgarh,Bijapur,-1,53.8,20.0,77.2,43.6,6.0,30.6
+chhattisgarh__bilaspur,Chhattisgarh,Bilaspur,2,25.7,24.0,78.1,27.2,17.1,80.5
+chhattisgarh__dantewada,Chhattisgarh,Dantewada,1,45.6,19.4,89.9,25.9,6.8,60.5
+chhattisgarh__dhamtari,Chhattisgarh,Dhamtari,2,30.5,17.9,67.3,18.4,12.7,89.8
+chhattisgarh__durg,Chhattisgarh,Durg,0,38.9,16.9,57.1,12.5,23.9,89.5
+chhattisgarh__gariyaband,Chhattisgarh,Gariyaband,2,28.9,21.9,73.9,20.0,9.1,81.0
+chhattisgarh__janjgir_champa,Chhattisgarh,Janjgir - Champa,2,32.5,24.6,74.1,21.5,12.8,78.8
+chhattisgarh__jashpur,Chhattisgarh,Jashpur,2,35.8,17.0,54.1,27.5,13.4,72.8
+chhattisgarh__kabeerdham,Chhattisgarh,Kabeerdham,2,37.9,12.0,67.5,20.6,11.8,80.3
+chhattisgarh__kodagaon,Chhattisgarh,Kodagaon,1,37.6,22.8,76.6,31.3,6.1,79.5
+chhattisgarh__korba,Chhattisgarh,Korba,2,34.7,14.7,63.6,24.4,16.2,73.3
+chhattisgarh__koriya,Chhattisgarh,Koriya,2,32.1,18.1,56.3,25.1,17.3,73.3
+chhattisgarh__mahasamund,Chhattisgarh,Mahasamund,2,36.8,14.0,75.8,21.3,12.6,84.2
+chhattisgarh__mungeli,Chhattisgarh,Mungeli,2,30.1,17.7,62.0,20.9,17.5,80.7
+chhattisgarh__narayanpur,Chhattisgarh,Narayanpur,1,43.7,21.5,86.8,28.1,5.7,52.8
+chhattisgarh__raigarh,Chhattisgarh,Raigarh,1,39.1,14.9,62.7,26.9,14.9,66.3
+chhattisgarh__raipur,Chhattisgarh,Raipur,2,32.2,21.7,74.6,14.4,15.7,84.0
+chhattisgarh__rajnandgaon,Chhattisgarh,Rajnandgaon,2,27.6,19.4,80.5,25.9,12.8,79.2
+chhattisgarh__sukma,Chhattisgarh,Sukma,-1,41.8,21.2,91.4,34.5,3.8,35.5
+chhattisgarh__surajpur,Chhattisgarh,Surajpur,2,27.6,19.3,51.1,29.5,14.7,75.4
+chhattisgarh__surguja,Chhattisgarh,Surguja,2,29.4,17.5,51.4,26.8,15.3,75.8
+chhattisgarh__uttar_bastar_kanker,Chhattisgarh,Uttar Bastar Kanker,2,24.8,24.5,62.3,25.5,6.8,80.5
+dadra_and_nagar_haveli_and_daman_and_diu__dadra_nagar_haveli,Dadra and Nagar Haveli and Daman and Diu,Dadra & Nagar Haveli,1,42.4,20.9,74.8,27.0,23.0,63.1
+dadra_and_nagar_haveli_and_daman_and_diu__daman,Dadra and Nagar Haveli and Daman and Diu,Daman,2,30.0,25.2,82.5,22.3,36.9,67.1
+dadra_and_nagar_haveli_and_daman_and_diu__diu,Dadra and Nagar Haveli and Daman and Diu,Diu,0,33.9,17.4,62.8,16.4,30.6,89.7
+delhi__central,Delhi,Central,0,33.5,13.5,70.3,10.4,44.8,77.0
+delhi__east,Delhi,East,0,35.2,15.7,65.9,11.9,41.3,78.0
+delhi__new_delhi,Delhi,New Delhi,0,27.4,6.8,72.9,12.8,41.8,69.4
+delhi__north,Delhi,North,0,38.7,8.8,62.5,9.6,43.3,89.5
+delhi__north_east,Delhi,North East,0,26.9,10.9,73.6,9.0,43.2,88.2
+delhi__north_west,Delhi,North West,0,25.0,8.9,67.5,9.2,41.8,70.2
+delhi__shahdara,Delhi,Shahdara,0,32.9,21.2,71.4,11.0,42.8,83.4
+delhi__south,Delhi,South,0,21.7,14.7,72.7,7.7,33.0,83.8
+delhi__south_east,Delhi,South East,0,27.1,10.6,70.1,9.0,42.9,86.2
+delhi__south_west,Delhi,South West,0,33.4,9.4,65.4,10.1,40.0,89.5
+delhi__west,Delhi,West,0,36.1,8.4,68.5,10.5,40.6,76.8
+goa__north_goa,Goa,North Goa,0,24.2,17.7,55.2,14.1,37.2,87.7
+goa__south_goa,Goa,South Goa,0,28.3,21.4,50.0,13.5,34.6,88.2
+gujarat__ahmedabad,Gujarat,Ahmedabad,2,35.5,17.5,72.0,19.4,30.1,86.4
+gujarat__amreli,Gujarat,Amreli,2,35.3,23.7,72.0,18.3,29.1,73.3
+gujarat__anand,Gujarat,Anand,1,38.4,28.6,78.4,32.0,20.9,82.1
+gujarat__aravali,Gujarat,Aravali,1,47.1,29.0,89.5,34.4,18.1,56.3
+gujarat__banaskantha,Gujarat,Banaskantha,1,39.0,25.5,79.0,36.7,11.7,53.9
+gujarat__bharuch,Gujarat,Bharuch,1,40.9,24.5,81.0,30.3,25.5,77.7
+gujarat__bhavnagar,Gujarat,Bhavnagar,2,32.6,29.6,71.5,20.8,29.4,72.9
+gujarat__botad,Gujarat,Botad,2,32.2,26.0,75.5,19.6,27.3,72.0
+gujarat__chhota_udaipur,Gujarat,Chhota Udaipur,1,48.6,28.4,87.7,30.9,7.6,53.0
+gujarat__dahod,Gujarat,Dahod,-1,55.3,27.8,87.2,39.1,6.5,35.9
+gujarat__devbhumi_dwarka,Gujarat,Devbhumi Dwarka,2,30.2,26.1,66.7,22.4,24.1,73.4
+gujarat__gandhinagar,Gujarat,Gandhinagar,2,38.1,30.6,81.2,21.2,29.5,84.6
+gujarat__gir_somnath,Gujarat,Gir Somnath,1,44.4,18.5,68.9,24.8,17.3,74.3
+gujarat__jamnagar,Gujarat,Jamnagar,2,28.4,23.8,75.0,17.3,29.5,86.6
+gujarat__junagadh,Gujarat,Junagadh,2,37.3,17.3,74.7,18.7,33.4,81.7
+gujarat__kachchh,Gujarat,Kachchh,2,37.5,20.2,68.6,28.1,25.7,85.8
+gujarat__kheda,Gujarat,Kheda,1,37.3,30.9,85.1,32.2,17.8,63.3
+gujarat__mahesana,Gujarat,Mahesana,2,31.0,28.2,86.0,24.4,24.3,72.1
+gujarat__mahisagar,Gujarat,Mahisagar,1,43.4,26.2,85.9,30.7,9.4,44.4
+gujarat__morbi,Gujarat,Morbi,2,32.9,25.2,75.3,21.2,24.6,80.1
+gujarat__narmada,Gujarat,Narmada,1,47.2,23.0,93.2,30.7,11.1,54.6
+gujarat__navsari,Gujarat,Navsari,2,36.8,29.0,75.3,21.8,18.7,80.1
+gujarat__panchmahal,Gujarat,Panchmahal,-1,47.1,35.7,91.0,33.1,16.1,58.9
+gujarat__patan,Gujarat,Patan,1,50.5,20.9,76.2,29.3,18.3,73.1
+gujarat__porbandar,Gujarat,Porbandar,2,18.2,21.8,77.9,15.8,27.8,85.7
+gujarat__rajkot,Gujarat,Rajkot,2,38.9,17.6,77.0,19.5,28.0,85.4
+gujarat__sabarkantha,Gujarat,Sabarkantha,1,37.0,33.1,81.1,26.6,15.5,61.0
+gujarat__surat,Gujarat,Surat,2,36.1,26.0,83.6,21.0,25.1,82.0
+gujarat__surendranagar,Gujarat,Surendranagar,1,39.2,27.1,81.0,24.1,20.7,63.8
+gujarat__tapi,Gujarat,Tapi,-1,41.7,36.6,80.7,35.4,12.6,70.2
+gujarat__the_dangs,Gujarat,The Dangs,-1,37.6,40.9,82.4,33.7,8.1,71.7
+gujarat__vadodara,Gujarat,Vadodara,2,42.3,20.1,86.4,20.9,27.6,85.6
+gujarat__valsad,Gujarat,Valsad,2,37.8,23.2,87.6,23.8,21.3,85.3
+haryana__ambala,Haryana,Ambala,0,24.1,10.9,64.2,14.8,41.6,87.2
+haryana__bhiwani,Haryana,Bhiwani,0,29.0,6.0,69.2,19.5,28.1,89.7
+haryana__dadri,Haryana,Dadri,0,23.9,10.6,67.2,17.0,28.8,90.4
+haryana__faridabad,Haryana,Faridabad,0,28.9,8.0,68.4,10.0,37.1,84.2
+haryana__fatehabad,Haryana,Fatehabad,0,24.6,16.0,59.3,19.8,29.8,87.3
+haryana__gurgaon,Haryana,Gurgaon,0,22.1,15.7,67.7,9.0,24.3,84.5
+haryana__hisar,Haryana,Hisar,0,27.8,16.4,70.5,18.5,30.2,89.1
+haryana__jhajjar,Haryana,Jhajjar,-1,15.6,8.0,76.9,10.1,43.5,91.7
+haryana__jind,Haryana,Jind,0,25.5,8.8,68.9,18.9,32.3,88.5
+haryana__kaithal,Haryana,Kaithal,0,29.9,20.7,61.4,16.5,32.7,89.7
+haryana__karnal,Haryana,Karnal,0,29.2,9.8,78.3,14.9,36.5,83.5
+haryana__kurukshetra,Haryana,Kurukshetra,0,24.9,12.8,73.7,11.8,37.3,82.6
+haryana__mahendragarh,Haryana,Mahendragarh,0,25.2,8.4,72.3,14.3,29.5,79.8
+haryana__mewat,Haryana,Mewat,1,44.4,14.2,76.4,19.2,14.9,71.7
+haryana__palwal,Haryana,Palwal,0,31.0,9.9,71.6,15.8,27.4,80.3
+haryana__panchkula,Haryana,Panchkula,0,21.8,12.0,53.1,14.1,39.9,82.6
+haryana__panipat,Haryana,Panipat,0,25.1,9.9,73.4,13.7,37.8,79.3
+haryana__rewari,Haryana,Rewari,0,25.9,9.3,71.3,11.7,28.3,86.4
+haryana__rohtak,Haryana,Rohtak,0,28.9,12.5,76.2,15.9,35.9,90.0
+haryana__sirsa,Haryana,Sirsa,0,25.0,12.6,70.1,20.8,29.3,81.9
+haryana__sonipat,Haryana,Sonipat,0,23.6,9.2,68.7,13.2,39.3,86.7
+haryana__yamunanagar,Haryana,Yamunanagar,0,27.7,12.1,72.9,14.0,38.0,83.5
+himachal_pradesh__bilaspur,Himachal Pradesh,Bilaspur,0,40.1,12.0,44.8,17.5,29.1,80.8
+himachal_pradesh__chamba,Himachal Pradesh,Chamba,0,42.6,15.4,46.5,14.6,23.2,86.5
+himachal_pradesh__hamirpur,Himachal Pradesh,Hamirpur,0,27.3,14.9,52.0,17.2,37.1,85.5
+himachal_pradesh__kangra,Himachal Pradesh,Kangra,0,28.0,19.4,55.3,15.2,31.0,73.3
+himachal_pradesh__kinnaur,Himachal Pradesh,Kinnaur,0,32.2,11.3,75.6,9.9,26.4,80.1
+himachal_pradesh__kullu,Himachal Pradesh,Kullu,2,35.9,16.1,75.3,11.0,29.8,81.2
+himachal_pradesh__lahul_and_spiti,Himachal Pradesh,Lahul and Spiti,2,28.5,16.3,91.0,9.9,26.9,61.7
+himachal_pradesh__mandi,Himachal Pradesh,Mandi,0,31.3,19.9,52.2,12.8,31.6,87.0
+himachal_pradesh__shimla,Himachal Pradesh,Shimla,0,27.1,15.5,59.1,9.9,28.4,87.3
+himachal_pradesh__sirmaur,Himachal Pradesh,Sirmaur,2,28.6,18.5,58.5,16.1,23.2,84.3
+himachal_pradesh__solan,Himachal Pradesh,Solan,0,32.3,20.9,50.4,11.9,29.7,81.8
+himachal_pradesh__una,Himachal Pradesh,Una,0,24.7,13.1,58.7,16.3,41.2,81.4
+jammu_and_kashmir__anantnag,Jammu and Kashmir,Anantnag,2,28.2,24.9,79.2,4.1,28.6,84.7
+jammu_and_kashmir__badgam,Jammu and Kashmir,Badgam,2,26.8,18.9,85.0,4.7,25.3,77.0
+jammu_and_kashmir__bandipore,Jammu and Kashmir,Bandipore,0,25.2,14.0,75.1,10.4,28.2,66.8
+jammu_and_kashmir__baramula,Jammu and Kashmir,Baramula,0,23.2,18.2,70.4,10.6,31.1,77.7
+jammu_and_kashmir__doda,Jammu and Kashmir,Doda,0,32.7,9.5,80.7,5.0,31.3,70.9
+jammu_and_kashmir__ganderbal,Jammu and Kashmir,Ganderbal,2,18.5,25.9,89.8,7.7,34.2,78.4
+jammu_and_kashmir__jammu,Jammu and Kashmir,Jammu,0,27.0,18.0,68.4,4.2,38.3,81.2
+jammu_and_kashmir__kathua,Jammu and Kashmir,Kathua,0,21.8,22.5,67.0,5.3,38.2,75.4
+jammu_and_kashmir__kishtwar,Jammu and Kashmir,Kishtwar,2,27.5,22.8,88.5,5.1,24.9,59.6
+jammu_and_kashmir__kulgam,Jammu and Kashmir,Kulgam,0,28.4,11.3,77.7,2.1,25.9,80.5
+jammu_and_kashmir__kupwara,Jammu and Kashmir,Kupwara,2,24.9,25.1,78.8,5.1,21.3,67.7
+jammu_and_kashmir__pulwama,Jammu and Kashmir,Pulwama,0,22.4,15.3,67.4,2.9,37.9,91.6
+jammu_and_kashmir__punch,Jammu and Kashmir,Punch,0,25.9,15.6,54.3,6.8,16.2,66.7
+jammu_and_kashmir__rajouri,Jammu and Kashmir,Rajouri,2,30.3,22.5,76.4,4.8,22.7,63.3
+jammu_and_kashmir__ramban,Jammu and Kashmir,Ramban,2,25.7,15.6,62.0,7.6,15.8,48.9
+jammu_and_kashmir__reasi,Jammu and Kashmir,Reasi,0,17.7,13.0,69.7,4.3,22.7,62.7
+jammu_and_kashmir__samba,Jammu and Kashmir,Samba,0,24.5,20.4,69.0,3.6,36.5,78.8
+jammu_and_kashmir__shupiyan,Jammu and Kashmir,Shupiyan,-1,22.0,32.8,57.1,2.0,27.6,86.5
+jammu_and_kashmir__srinagar,Jammu and Kashmir,Srinagar,0,33.0,18.6,77.0,3.5,27.8,86.8
+jammu_and_kashmir__udhampur,Jammu and Kashmir,Udhampur,2,37.3,19.8,70.4,4.0,29.3,69.8
+jharkhand__bokaro,Jharkhand,Bokaro,1,36.2,19.7,66.5,26.6,15.1,64.4
+jharkhand__chatra,Jharkhand,Chatra,1,42.2,17.2,62.6,32.2,10.4,48.1
+jharkhand__deoghar,Jharkhand,Deoghar,1,41.7,17.7,73.9,32.5,10.9,41.6
+jharkhand__dhanbad,Jharkhand,Dhanbad,2,27.0,14.0,66.5,26.0,16.4,67.6
+jharkhand__dumka,Jharkhand,Dumka,1,38.2,27.8,75.1,29.6,9.1,41.5
+jharkhand__garhwa,Jharkhand,Garhwa,1,47.7,18.9,62.5,28.8,13.6,54.1
+jharkhand__giridih,Jharkhand,Giridih,1,31.9,27.8,62.8,27.3,7.8,59.2
+jharkhand__godda,Jharkhand,Godda,1,39.4,24.5,75.1,23.6,10.7,54.9
+jharkhand__gumla,Jharkhand,Gumla,1,40.2,20.1,65.8,25.2,5.6,50.1
+jharkhand__hazaribagh,Jharkhand,Hazaribagh,1,37.8,16.2,62.1,25.3,15.0,55.6
+jharkhand__jamtara,Jharkhand,Jamtara,1,41.9,23.0,72.8,30.6,7.1,52.8
+jharkhand__khunti,Jharkhand,Khunti,1,38.5,32.1,66.9,20.6,3.9,55.2
+jharkhand__kodarma,Jharkhand,Kodarma,1,34.6,18.0,60.0,29.9,12.4,54.0
+jharkhand__latehar,Jharkhand,Latehar,1,40.1,19.2,68.3,31.1,7.3,51.4
+jharkhand__lohardaga,Jharkhand,Lohardaga,1,40.7,26.6,68.7,24.1,7.0,67.7
+jharkhand__pakur,Jharkhand,Pakur,1,51.3,23.6,72.1,34.4,8.0,38.3
+jharkhand__palamu,Jharkhand,Palamu,1,43.7,18.4,68.2,26.7,10.8,46.3
+jharkhand__pashchimi_singhbhum,Jharkhand,Pashchimi Singhbhum,-1,60.6,30.5,73.3,33.1,7.1,37.7
+jharkhand__purbi_singhbhum,Jharkhand,Purbi Singhbhum,2,35.9,29.4,67.4,15.5,18.6,70.2
+jharkhand__ramgarh,Jharkhand,Ramgarh,1,35.3,23.5,59.7,27.3,14.1,64.2
+jharkhand__ranchi,Jharkhand,Ranchi,2,28.3,32.7,62.8,21.2,14.9,77.2
+jharkhand__sahibganj,Jharkhand,Sahibganj,1,40.0,19.7,72.6,20.3,6.4,43.2
+jharkhand__simdega,Jharkhand,Simdega,1,42.2,21.1,75.4,25.8,7.9,71.3
+karnataka__bagalkot,Karnataka,Bagalkot,1,48.3,16.9,63.8,17.1,28.6,51.3
+karnataka__bangalore,Karnataka,Bangalore,0,31.3,19.2,58.9,10.0,40.1,90.4
+karnataka__bangalore_rural,Karnataka,Bangalore Rural,0,36.6,16.2,60.8,14.1,33.2,88.8
+karnataka__belgaum,Karnataka,Belgaum,2,32.8,23.6,72.7,22.2,23.8,67.7
+karnataka__bellary,Karnataka,Bellary,2,36.1,22.9,67.5,22.2,27.3,64.1
+karnataka__bidar,Karnataka,Bidar,1,36.8,22.1,69.3,24.9,20.8,56.5
+karnataka__bijapur,Karnataka,Bijapur,1,45.9,15.0,65.2,18.1,27.4,44.8
+karnataka__chamarajanagar,Karnataka,Chamarajanagar,2,32.2,18.0,68.7,17.9,30.6,75.2
+karnataka__chikkaballapura,Karnataka,Chikkaballapura,2,31.3,16.1,59.0,22.6,26.6,84.9
+karnataka__chikmagalur,Karnataka,Chikmagalur,0,27.3,24.9,53.2,14.2,33.2,92.3
+karnataka__chitradurga,Karnataka,Chitradurga,2,36.0,17.9,61.1,14.5,37.4,63.1
+karnataka__dakshina_kannada,Karnataka,Dakshina Kannada,-1,25.1,30.5,51.1,12.6,22.2,97.1
+karnataka__davanagere,Karnataka,Davanagere,2,38.4,18.8,70.2,15.9,38.1,83.3
+karnataka__dharwad,Karnataka,Dharwad,2,45.2,16.5,67.2,17.3,33.8,79.3
+karnataka__gadag,Karnataka,Gadag,1,45.2,18.2,70.3,18.9,30.6,55.2
+karnataka__gulbarga,Karnataka,Gulbarga,1,34.5,25.0,75.1,20.8,21.8,36.5
+karnataka__hassan,Karnataka,Hassan,0,27.1,15.2,63.6,11.1,36.1,87.9
+karnataka__haveri,Karnataka,Haveri,2,29.9,17.7,66.9,19.9,29.1,68.9
+karnataka__kodagu,Karnataka,Kodagu,0,30.4,21.7,54.4,12.0,34.7,93.9
+karnataka__kolar,Karnataka,Kolar,0,31.1,15.5,57.9,17.8,27.9,89.2
+karnataka__koppal,Karnataka,Koppal,1,49.1,23.1,70.7,24.9,21.9,58.8
+karnataka__mandya,Karnataka,Mandya,0,24.3,11.8,58.2,13.7,38.7,86.7
+karnataka__mysore,Karnataka,Mysore,0,27.5,15.6,57.2,14.7,36.4,86.4
+karnataka__raichur,Karnataka,Raichur,1,39.8,23.2,73.6,23.3,19.9,53.0
+karnataka__ramanagara,Karnataka,Ramanagara,0,15.6,20.0,60.2,13.2,36.5,89.6
+karnataka__shimoga,Karnataka,Shimoga,2,29.0,23.2,68.9,15.0,30.3,85.4
+karnataka__tumkur,Karnataka,Tumkur,0,40.3,10.9,67.6,15.2,30.4,86.1
+karnataka__udupi,Karnataka,Udupi,0,23.1,17.6,58.3,23.8,22.9,94.5
+karnataka__uttara_kannada,Karnataka,Uttara Kannada,2,29.6,21.9,69.0,18.4,22.6,89.6
+karnataka__yadgir,Karnataka,Yadgir,-1,57.6,17.7,76.0,26.0,18.8,37.4
+kerala__alappuzha,Kerala,Alappuzha,0,20.1,14.4,30.3,14.3,41.9,99.2
+kerala__ernakulam,Kerala,Ernakulam,0,22.0,17.1,36.4,8.0,39.6,99.3
+kerala__idukki,Kerala,Idukki,-1,24.3,14.5,32.0,9.0,36.3,97.5
+kerala__kannur,Kerala,Kannur,0,19.4,14.0,37.2,8.7,32.4,99.5
+kerala__kasaragod,Kerala,Kasaragod,0,25.3,12.6,34.3,9.4,28.4,98.9
+kerala__kollam,Kerala,Kollam,-1,15.5,21.4,32.5,9.5,43.5,97.5
+kerala__kottayam,Kerala,Kottayam,0,23.4,8.4,36.8,12.3,39.8,98.6
+kerala__kozhikode,Kerala,Kozhikode,-1,21.3,14.1,32.1,8.4,30.7,99.6
+kerala__malappuram,Kerala,Malappuram,0,29.4,18.2,47.2,10.3,36.6,99.9
+kerala__palakkad,Kerala,Palakkad,0,29.7,21.7,51.9,12.9,32.9,99.0
+kerala__pathanamthitta,Kerala,Pathanamthitta,0,22.7,11.4,44.2,12.3,43.8,98.9
+kerala__thiruvananthapuram,Kerala,Thiruvananthapuram,-1,19.5,17.4,33.0,6.6,50.6,95.4
+kerala__thrissur,Kerala,Thrissur,0,22.0,9.6,48.7,10.9,42.8,99.5
+kerala__wayanad,Kerala,Wayanad,0,31.3,16.1,39.4,14.0,26.7,97.6
+ladakh__kargil,Ladakh,Kargil,2,36.5,17.7,87.9,3.5,26.3,42.3
+ladakh__leh_ladakh,Ladakh,Leh (Ladakh),-1,24.3,17.2,95.5,5.3,30.2,42.4
+lakshadweep__lakshadweep,Lakshadweep,Lakshadweep,0,32.0,17.4,43.1,8.0,33.5,99.8
+madhya_pradesh__agar_malwa,Madhya Pradesh,Agar Malwa,1,40.3,18.7,71.6,26.7,8.8,72.3
+madhya_pradesh__alirajpur,Madhya Pradesh,Alirajpur,2,34.6,15.4,76.4,19.6,10.9,84.7
+madhya_pradesh__anuppur,Madhya Pradesh,Anuppur,2,24.0,18.4,49.2,26.5,15.5,69.4
+madhya_pradesh__ashoknagar,Madhya Pradesh,Ashoknagar,1,32.6,19.7,59.7,26.1,15.4,53.7
+madhya_pradesh__balaghat,Madhya Pradesh,Balaghat,1,41.9,20.5,56.8,30.2,4.3,79.6
+madhya_pradesh__barwani,Madhya Pradesh,Barwani,1,45.8,18.9,78.2,27.1,8.2,61.0
+madhya_pradesh__betul,Madhya Pradesh,Betul,2,30.8,21.7,57.8,24.7,17.7,59.8
+madhya_pradesh__bhind,Madhya Pradesh,Bhind,2,32.2,12.4,75.6,24.3,20.5,79.9
+madhya_pradesh__bhopal,Madhya Pradesh,Bhopal,2,19.9,20.6,68.5,18.2,31.5,79.6
+madhya_pradesh__burhanpur,Madhya Pradesh,Burhanpur,1,38.7,27.9,77.9,20.9,12.2,74.0
+madhya_pradesh__chhatarpur,Madhya Pradesh,Chhatarpur,1,45.1,17.5,87.2,25.2,13.9,55.5
+madhya_pradesh__chhindwara,Madhya Pradesh,Chhindwara,2,23.9,18.1,50.5,28.5,18.6,77.1
+madhya_pradesh__damoh,Madhya Pradesh,Damoh,1,40.3,16.2,76.3,23.7,17.4,40.6
+madhya_pradesh__datia,Madhya Pradesh,Datia,2,36.8,16.4,72.8,23.0,19.1,66.8
+madhya_pradesh__dewas,Madhya Pradesh,Dewas,2,36.8,20.4,79.4,22.5,19.2,69.6
+madhya_pradesh__dhar,Madhya Pradesh,Dhar,2,28.8,29.5,65.0,17.1,10.1,61.9
+madhya_pradesh__dindori,Madhya Pradesh,Dindori,1,38.9,15.8,78.1,29.3,7.9,47.9
+madhya_pradesh__guna,Madhya Pradesh,Guna,2,31.9,10.1,75.1,18.4,12.0,55.6
+madhya_pradesh__gwalior,Madhya Pradesh,Gwalior,2,40.1,12.4,78.4,20.4,26.1,83.2
+madhya_pradesh__harda,Madhya Pradesh,Harda,1,38.8,28.0,85.6,15.9,16.8,68.8
+madhya_pradesh__hoshangabad,Madhya Pradesh,Hoshangabad,2,34.8,19.5,78.8,21.9,20.6,68.5
+madhya_pradesh__indore,Madhya Pradesh,Indore,2,28.7,21.2,78.8,15.6,19.0,90.0
+madhya_pradesh__jabalpur,Madhya Pradesh,Jabalpur,-1,18.0,26.4,37.8,27.8,14.6,61.9
+madhya_pradesh__jhabua,Madhya Pradesh,Jhabua,1,49.3,17.9,80.1,29.2,11.6,57.6
+madhya_pradesh__katni,Madhya Pradesh,Katni,1,49.5,21.8,78.7,18.1,16.4,53.5
+madhya_pradesh__khandwa_east_nimar,Madhya Pradesh,Khandwa (East Nimar),1,38.4,20.7,86.8,21.7,13.7,76.7
+madhya_pradesh__khargone_west_nimar,Madhya Pradesh,Khargone (West Nimar),2,31.4,27.4,71.5,16.7,15.0,73.8
+madhya_pradesh__mandla,Madhya Pradesh,Mandla,1,32.1,15.9,70.2,26.8,10.7,58.4
+madhya_pradesh__mandsaur,Madhya Pradesh,Mandsaur,2,30.9,13.1,65.4,29.4,19.2,65.4
+madhya_pradesh__morena,Madhya Pradesh,Morena,1,40.0,10.1,74.7,22.3,20.2,62.7
+madhya_pradesh__narsimhapur,Madhya Pradesh,Narsimhapur,2,32.0,19.6,73.4,25.1,20.1,77.0
+madhya_pradesh__neemuch,Madhya Pradesh,Neemuch,2,33.0,13.1,77.2,18.8,20.1,68.9
+madhya_pradesh__panna,Madhya Pradesh,Panna,1,45.1,23.2,74.5,26.8,15.7,43.8
+madhya_pradesh__raisen,Madhya Pradesh,Raisen,2,30.4,21.1,61.1,20.5,23.5,69.6
+madhya_pradesh__rajgarh,Madhya Pradesh,Rajgarh,1,27.6,22.4,77.5,28.0,14.1,47.8
+madhya_pradesh__ratlam,Madhya Pradesh,Ratlam,2,29.0,16.2,74.0,23.4,17.0,69.4
+madhya_pradesh__rewa,Madhya Pradesh,Rewa,1,37.0,18.7,78.0,16.5,18.2,46.1
+madhya_pradesh__sagar,Madhya Pradesh,Sagar,1,42.7,15.2,83.3,22.8,20.2,68.8
+madhya_pradesh__satna,Madhya Pradesh,Satna,1,49.4,16.8,81.8,21.3,20.4,55.4
+madhya_pradesh__sehore,Madhya Pradesh,Sehore,2,21.9,20.3,82.4,27.1,20.6,75.2
+madhya_pradesh__seoni,Madhya Pradesh,Seoni,2,23.5,21.1,71.8,26.6,15.7,56.2
+madhya_pradesh__shahdol,Madhya Pradesh,Shahdol,1,44.0,20.4,57.3,28.3,14.5,61.4
+madhya_pradesh__shajapur,Madhya Pradesh,Shajapur,2,27.8,23.4,76.1,23.1,16.0,74.5
+madhya_pradesh__sheopur,Madhya Pradesh,Sheopur,1,45.8,16.2,71.6,30.5,11.2,48.0
+madhya_pradesh__shivpuri,Madhya Pradesh,Shivpuri,1,39.2,18.4,70.5,26.7,16.4,55.5
+madhya_pradesh__sidhi,Madhya Pradesh,Sidhi,1,39.1,16.6,72.5,22.9,14.6,44.7
+madhya_pradesh__singrauli,Madhya Pradesh,Singrauli,1,37.3,25.2,56.6,25.6,11.9,52.6
+madhya_pradesh__tikamgarh,Madhya Pradesh,Tikamgarh,2,27.5,19.7,67.5,21.3,10.4,56.6
+madhya_pradesh__ujjain,Madhya Pradesh,Ujjain,1,34.7,29.8,81.6,21.1,15.2,72.8
+madhya_pradesh__umaria,Madhya Pradesh,Umaria,1,45.3,15.5,71.5,21.1,14.6,53.7
+madhya_pradesh__vidisha,Madhya Pradesh,Vidisha,2,36.5,16.6,52.3,23.1,19.8,65.2
+maharashtra__ahmednagar,Maharashtra,Ahmednagar,2,31.7,24.9,64.5,21.5,23.0,79.5
+maharashtra__akola,Maharashtra,Akola,2,31.8,29.4,77.5,16.1,19.6,69.5
+maharashtra__amravati,Maharashtra,Amravati,2,29.0,26.2,74.4,20.5,20.3,75.7
+maharashtra__aurangabad,Maharashtra,Aurangabad,2,34.2,26.4,64.5,20.3,24.4,69.1
+maharashtra__bhandara,Maharashtra,Bhandara,2,31.3,28.4,72.8,25.8,9.8,81.8
+maharashtra__bid,Maharashtra,Bid,2,40.8,28.4,61.0,20.8,21.9,66.4
+maharashtra__buldana,Maharashtra,Buldana,1,45.0,31.7,79.4,21.6,15.7,68.9
+maharashtra__chandrapur,Maharashtra,Chandrapur,-1,37.3,38.5,76.6,26.5,9.4,77.3
+maharashtra__dhule,Maharashtra,Dhule,1,37.6,38.9,72.2,26.5,23.9,58.9
+maharashtra__gadchiroli,Maharashtra,Gadchiroli,1,35.7,30.0,76.6,24.3,5.6,62.4
+maharashtra__gondiya,Maharashtra,Gondiya,1,36.9,23.7,78.0,23.4,9.4,74.3
+maharashtra__hingoli,Maharashtra,Hingoli,1,37.4,25.8,72.5,24.9,16.6,69.0
+maharashtra__jalgaon,Maharashtra,Jalgaon,1,36.3,30.5,85.2,22.2,26.2,59.7
+maharashtra__jalna,Maharashtra,Jalna,1,38.0,22.2,68.3,23.3,20.6,63.6
+maharashtra__kolhapur,Maharashtra,Kolhapur,2,33.6,18.9,66.4,19.2,23.7,82.0
+maharashtra__latur,Maharashtra,Latur,1,43.2,18.0,59.5,24.2,17.6,72.5
+maharashtra__mumbai,Maharashtra,Mumbai,2,26.6,25.3,72.8,12.0,25.0,58.6
+maharashtra__mumbai_suburban,Maharashtra,Mumbai Suburban,2,37.2,18.6,65.6,12.2,40.4,62.6
+maharashtra__nagpur,Maharashtra,Nagpur,-1,27.6,34.0,70.5,17.1,13.4,88.9
+maharashtra__nanded,Maharashtra,Nanded,2,36.0,19.0,76.1,22.9,19.2,68.0
+maharashtra__nandurbar,Maharashtra,Nandurbar,1,45.8,30.7,79.3,36.1,12.9,54.1
+maharashtra__nashik,Maharashtra,Nashik,1,42.2,27.2,67.3,25.6,21.7,68.3
+maharashtra__osmanabad,Maharashtra,Osmanabad,2,37.2,16.1,67.4,19.1,25.1,71.2
+maharashtra__palghar,Maharashtra,Palghar,2,33.0,23.9,70.3,27.9,17.0,75.1
+maharashtra__parbhani,Maharashtra,Parbhani,2,37.6,22.8,75.4,20.4,23.7,60.1
+maharashtra__pune,Maharashtra,Pune,2,30.7,31.4,58.7,19.6,31.0,79.6
+maharashtra__raigarh,Maharashtra,Raigarh,2,35.8,19.1,67.0,21.8,23.1,74.8
+maharashtra__ratnagiri,Maharashtra,Ratnagiri,2,31.7,23.7,69.4,25.8,17.7,85.6
+maharashtra__sangli,Maharashtra,Sangli,2,35.0,18.6,62.7,15.0,27.8,84.7
+maharashtra__satara,Maharashtra,Satara,2,20.2,20.5,68.9,22.9,26.6,78.7
+maharashtra__sindhudurg,Maharashtra,Sindhudurg,2,30.8,27.7,55.6,21.5,20.8,87.9
+maharashtra__solapur,Maharashtra,Solapur,2,36.3,23.2,70.9,21.2,28.2,67.8
+maharashtra__thane,Maharashtra,Thane,2,40.8,17.8,67.9,18.9,30.7,74.7
+maharashtra__wardha,Maharashtra,Wardha,2,27.7,28.1,71.4,17.1,19.6,80.2
+maharashtra__washim,Maharashtra,Washim,1,35.3,31.7,70.4,20.1,14.2,61.5
+maharashtra__yavatmal,Maharashtra,Yavatmal,1,36.6,27.5,75.2,23.2,10.5,66.4
+manipur__bishnupur,Manipur,Bishnupur,0,15.5,7.9,42.4,7.7,40.9,52.6
+manipur__chandel,Manipur,Chandel,0,34.0,8.3,42.4,3.7,33.7,85.2
+manipur__churachandpur,Manipur,Churachandpur,0,25.1,12.1,41.1,7.1,28.0,81.2
+manipur__imphal_east,Manipur,Imphal East,0,18.4,11.7,50.3,8.7,40.1,59.5
+manipur__imphal_west,Manipur,Imphal West,0,15.6,9.3,41.8,6.3,36.9,58.7
+manipur__senapati,Manipur,Senapati,0,27.3,10.7,48.5,5.3,24.9,84.4
+manipur__tamenglong,Manipur,Tamenglong,0,27.1,9.6,37.0,4.6,24.4,77.9
+manipur__thoubal,Manipur,Thoubal,0,31.5,8.3,39.7,7.3,31.3,61.3
+manipur__ukhrul,Manipur,Ukhrul,0,27.1,11.6,34.6,9.7,14.5,81.4
+meghalaya__east_garo_hills,Meghalaya,East Garo Hills,-1,39.7,20.1,28.0,8.5,7.0,83.9
+meghalaya__east_jaintia_hills,Meghalaya,East Jaintia Hills,-1,49.8,8.5,47.2,13.5,15.2,83.6
+meghalaya__east_khasi_hills,Meghalaya,East Khasi Hills,-1,44.6,11.2,39.0,11.6,15.6,80.9
+meghalaya__north_garo_hills,Meghalaya,North Garo Hills,-1,35.6,11.7,30.2,7.7,11.1,84.9
+meghalaya__ribhoi,Meghalaya,Ribhoi,2,42.5,17.9,45.7,15.5,12.2,85.3
+meghalaya__south_garo_hills,Meghalaya,South Garo Hills,-1,29.8,18.3,33.6,6.6,6.9,88.4
+meghalaya__south_west_garo_hills,Meghalaya,South West Garo Hills,-1,32.2,19.9,35.5,8.5,9.0,71.4
+meghalaya__south_west_khasi_hills,Meghalaya,South West Khasi Hills,2,51.4,10.4,61.3,17.2,8.9,89.6
+meghalaya__west_garo_hills,Meghalaya,West Garo Hills,-1,39.5,14.9,30.2,7.7,7.2,86.3
+meghalaya__west_jaintia_hills,Meghalaya,West Jaintia Hills,-1,48.7,9.7,54.6,9.6,15.4,75.1
+meghalaya__west_khasi_hills,Meghalaya,West Khasi Hills,-1,59.0,8.0,56.2,14.6,8.7,87.8
+mizoram__aizawl,Mizoram,Aizawl,0,25.3,7.3,44.0,3.8,29.7,96.1
+mizoram__champhai,Mizoram,Champhai,0,27.2,12.1,38.3,5.8,22.9,98.3
+mizoram__kolasib,Mizoram,Kolasib,0,30.4,11.3,53.8,5.9,26.0,96.8
+mizoram__lawngtlai,Mizoram,Lawngtlai,0,32.7,16.2,55.3,7.1,14.1,90.3
+mizoram__lunglei,Mizoram,Lunglei,0,26.5,9.5,45.7,6.2,20.6,95.6
+mizoram__mamit,Mizoram,Mamit,0,26.4,7.4,45.5,4.1,21.8,92.7
+mizoram__saiha,Mizoram,Saiha,0,43.8,7.7,46.4,9.3,18.9,91.5
+mizoram__serchhip,Mizoram,Serchhip,0,31.8,8.4,43.2,5.9,24.0,98.2
+nagaland__dimapur,Nagaland,Dimapur,2,28.3,25.0,48.9,9.6,21.1,81.1
+nagaland__kiphire,Nagaland,Kiphire,2,36.9,11.0,55.2,13.9,9.3,83.1
+nagaland__kohima,Nagaland,Kohima,-1,28.3,26.9,38.4,11.7,11.6,87.4
+nagaland__longleng,Nagaland,Longleng,-1,34.1,19.8,40.4,14.4,7.0,86.6
+nagaland__mokokchung,Nagaland,Mokokchung,-1,31.4,11.7,35.5,11.3,15.2,96.7
+nagaland__mon,Nagaland,Mon,-1,35.5,7.8,39.4,8.7,9.4,86.4
+nagaland__peren,Nagaland,Peren,0,34.9,9.1,51.0,6.6,16.4,89.4
+nagaland__phek,Nagaland,Phek,0,28.0,12.9,44.9,14.8,14.1,90.1
+nagaland__tuensang,Nagaland,Tuensang,-1,37.1,24.6,38.8,15.9,10.8,92.0
+nagaland__wokha,Nagaland,Wokha,0,26.3,23.5,45.4,8.8,18.3,88.5
+nagaland__zunheboto,Nagaland,Zunheboto,-1,44.0,26.9,34.9,5.6,8.9,88.9
+odisha__anugul,Odisha,Anugul,2,28.1,25.1,75.3,20.6,22.7,66.4
+odisha__balangir,Odisha,Balangir,2,32.7,25.5,74.9,21.5,15.9,66.3
+odisha__baleshwar,Odisha,Baleshwar,2,24.4,15.0,43.2,23.9,21.6,70.9
+odisha__bargarh,Odisha,Bargarh,2,38.9,18.0,56.2,19.0,19.9,61.9
+odisha__baudh,Odisha,Baudh,1,37.0,20.1,56.2,22.1,18.5,52.9
+odisha__bhadrak,Odisha,Bhadrak,2,32.3,15.8,68.7,24.7,18.3,62.0
+odisha__cuttack,Odisha,Cuttack,0,20.4,14.2,63.8,15.7,32.5,60.2
+odisha__debagarh,Odisha,Debagarh,2,28.4,27.3,61.5,23.3,13.4,69.9
+odisha__dhenkanal,Odisha,Dhenkanal,2,33.3,22.7,62.0,18.9,21.8,58.2
+odisha__gajapati,Odisha,Gajapati,1,43.4,16.1,64.4,23.5,17.5,58.3
+odisha__ganjam,Odisha,Ganjam,0,23.9,10.2,61.3,11.2,36.9,72.9
+odisha__jagatsinghapur,Odisha,Jagatsinghapur,0,13.2,10.7,58.2,12.9,35.5,60.1
+odisha__jajapur,Odisha,Jajapur,2,25.5,15.9,66.4,24.4,21.3,47.4
+odisha__jharsuguda,Odisha,Jharsuguda,2,27.1,16.9,65.5,21.2,27.0,70.0
+odisha__kalahandi,Odisha,Kalahandi,2,33.0,17.2,68.8,23.8,15.0,64.4
+odisha__kandhamal,Odisha,Kandhamal,1,34.2,23.3,55.3,21.0,15.7,52.4
+odisha__kendrapara,Odisha,Kendrapara,2,28.6,7.9,61.5,20.5,24.1,57.3
+odisha__kendujhar,Odisha,Kendujhar,1,36.2,23.8,64.6,25.9,17.0,47.6
+odisha__khordha,Odisha,Khordha,0,17.1,13.2,56.1,10.0,39.3,73.2
+odisha__koraput,Odisha,Koraput,1,43.1,15.9,69.7,27.2,9.2,39.4
+odisha__malkangiri,Odisha,Malkangiri,1,44.3,19.3,78.7,38.6,10.1,41.4
+odisha__mayurbhanj,Odisha,Mayurbhanj,1,36.7,28.5,71.7,30.2,14.3,54.4
+odisha__nabarangapur,Odisha,Nabarangapur,1,44.1,25.2,70.8,30.9,8.1,44.1
+odisha__nayagarh,Odisha,Nayagarh,0,20.0,10.5,55.2,13.1,30.3,67.1
+odisha__nuapada,Odisha,Nuapada,1,43.1,18.1,73.5,30.7,11.9,58.4
+odisha__puri,Odisha,Puri,0,13.8,8.9,51.0,12.9,40.4,67.3
+odisha__rayagada,Odisha,Rayagada,1,43.6,16.1,70.5,26.7,14.8,50.5
+odisha__sambalpur,Odisha,Sambalpur,2,40.7,25.5,64.5,19.7,21.4,62.4
+odisha__subarnapur,Odisha,Subarnapur,2,29.6,26.0,73.1,20.5,21.7,66.7
+odisha__sundargarh,Odisha,Sundargarh,2,32.9,21.1,77.1,21.1,19.6,65.5
+puducherry__karaikal,Puducherry,Karaikal,0,25.5,15.3,65.5,12.7,39.3,84.3
+puducherry__mahe,Puducherry,Mahe,-1,48.2,7.3,36.9,6.2,28.8,99.8
+puducherry__puducherry,Puducherry,Puducherry,0,17.0,11.6,66.3,8.1,48.5,84.6
+puducherry__yanam,Puducherry,Yanam,0,25.0,12.4,39.7,8.5,51.6,84.1
+punjab__amritsar,Punjab,Amritsar,0,19.4,11.9,73.6,9.6,42.3,86.0
+punjab__barnala,Punjab,Barnala,0,33.8,9.4,60.6,13.0,37.7,90.7
+punjab__bathinda,Punjab,Bathinda,0,23.0,15.4,69.6,16.5,37.5,88.4
+punjab__faridkot,Punjab,Faridkot,0,28.1,10.3,76.1,16.3,39.4,87.5
+punjab__fatehgarh_sahib,Punjab,Fatehgarh Sahib,0,30.0,7.1,61.5,9.8,48.2,87.6
+punjab__fazilka,Punjab,Fazilka,0,35.9,9.5,70.0,19.4,31.6,81.8
+punjab__firozpur,Punjab,Firozpur,0,30.0,12.9,73.4,12.6,39.2,84.8
+punjab__gurudaspur,Punjab,Gurudaspur,0,25.1,9.5,70.1,11.1,41.0,85.4
+punjab__hoshiarpur,Punjab,Hoshiarpur,0,19.3,11.5,69.6,10.8,40.7,89.7
+punjab__jalandhar,Punjab,Jalandhar,0,24.8,10.3,69.2,11.9,48.3,88.2
+punjab__kapurthala,Punjab,Kapurthala,0,24.6,12.8,68.7,11.5,42.4,87.7
+punjab__ludhiana,Punjab,Ludhiana,-1,22.1,5.9,77.9,10.1,45.1,84.6
+punjab__mansa,Punjab,Mansa,0,36.6,12.1,78.2,16.1,32.9,85.4
+punjab__moga,Punjab,Moga,0,22.0,12.0,70.3,13.4,33.1,87.8
+punjab__muktsar,Punjab,Muktsar,2,35.0,13.6,69.0,18.4,30.8,82.9
+punjab__pathankot,Punjab,Pathankot,0,22.1,10.3,68.3,11.0,40.0,79.2
+punjab__patiala,Punjab,Patiala,0,20.3,9.9,76.7,14.0,42.9,88.1
+punjab__rupnagar,Punjab,Rupnagar,0,15.1,9.1,65.5,13.4,45.3,84.0
+punjab__sahibzada_ajit_singh_nagar,Punjab,Sahibzada Ajit Singh Nagar,0,26.2,10.7,63.7,9.5,48.9,87.6
+punjab__sangrur,Punjab,Sangrur,0,23.4,10.4,66.9,14.1,37.6,92.4
+punjab__shahid_bhagat_singh_nagar,Punjab,Shahid Bhagat Singh Nagar,0,17.9,12.0,63.9,9.8,41.8,91.3
+punjab__tarn_taran,Punjab,Tarn Taran,0,23.8,11.3,70.5,12.5,39.0,82.0
+rajasthan__ajmer,Rajasthan,Ajmer,2,22.3,20.0,76.3,14.2,18.9,77.5
+rajasthan__alwar,Rajasthan,Alwar,2,33.9,15.6,63.2,24.3,17.3,66.0
+rajasthan__banswara,Rajasthan,Banswara,1,44.6,17.3,82.1,23.3,4.5,40.8
+rajasthan__baran,Rajasthan,Baran,1,46.0,21.3,65.1,20.5,10.1,59.0
+rajasthan__barmer,Rajasthan,Barmer,2,39.1,11.5,67.1,19.7,4.5,83.6
+rajasthan__bharatpur,Rajasthan,Bharatpur,1,40.3,12.2,75.7,23.5,12.4,62.7
+rajasthan__bhilwara,Rajasthan,Bhilwara,2,22.6,17.4,62.7,16.3,12.4,62.3
+rajasthan__bikaner,Rajasthan,Bikaner,2,22.8,25.6,82.4,17.8,14.4,79.8
+rajasthan__bundi,Rajasthan,Bundi,1,30.0,19.6,74.9,29.6,12.4,56.3
+rajasthan__chittaurgarh,Rajasthan,Chittaurgarh,2,31.4,14.6,72.4,20.2,15.3,63.8
+rajasthan__churu,Rajasthan,Churu,2,27.1,16.5,78.1,20.3,20.3,80.2
+rajasthan__dausa,Rajasthan,Dausa,1,37.7,20.7,74.4,22.7,9.1,59.4
+rajasthan__dhaulpur,Rajasthan,Dhaulpur,1,45.7,13.7,81.7,21.5,11.7,57.5
+rajasthan__dungarpur,Rajasthan,Dungarpur,1,31.4,15.6,79.8,26.8,4.4,59.9
+rajasthan__ganganagar,Rajasthan,Ganganagar,2,24.5,24.9,72.3,14.3,19.5,83.4
+rajasthan__hanumangarh,Rajasthan,Hanumangarh,2,24.2,19.8,81.0,19.3,17.6,83.8
+rajasthan__jaipur,Rajasthan,Jaipur,2,25.0,14.6,71.3,16.6,18.1,79.6
+rajasthan__jaisalmer,Rajasthan,Jaisalmer,2,25.5,25.0,58.6,16.3,11.2,75.7
+rajasthan__jalor,Rajasthan,Jalor,1,44.3,12.1,66.3,19.7,4.3,77.4
+rajasthan__jhalawar,Rajasthan,Jhalawar,1,34.0,29.0,73.1,19.8,8.6,62.1
+rajasthan__jhunjhunu,Rajasthan,Jhunjhunu,2,20.9,13.9,77.2,20.0,19.0,79.0
+rajasthan__jodhpur,Rajasthan,Jodhpur,2,32.6,13.3,64.4,16.9,13.3,75.4
+rajasthan__karauli,Rajasthan,Karauli,1,37.6,26.6,75.9,23.0,10.5,49.9
+rajasthan__kota,Rajasthan,Kota,2,29.5,20.8,66.7,15.5,13.0,79.0
+rajasthan__nagaur,Rajasthan,Nagaur,2,31.5,16.2,65.1,18.9,13.0,79.0
+rajasthan__pali,Rajasthan,Pali,2,35.9,18.3,72.6,16.3,8.1,81.8
+rajasthan__pratapgarh,Rajasthan,Pratapgarh,1,29.0,24.9,65.8,24.1,5.9,46.3
+rajasthan__rajsamand,Rajasthan,Rajsamand,2,30.3,16.6,84.3,18.1,8.3,72.1
+rajasthan__sawai_madhopur,Rajasthan,Sawai Madhopur,2,26.9,22.0,73.3,25.8,11.1,71.2
+rajasthan__sikar,Rajasthan,Sikar,2,23.1,12.8,61.5,21.4,19.6,77.9
+rajasthan__sirohi,Rajasthan,Sirohi,1,30.7,16.4,75.8,17.7,7.9,54.1
+rajasthan__tonk,Rajasthan,Tonk,2,33.1,18.1,64.6,23.8,10.0,66.2
+rajasthan__udaipur,Rajasthan,Udaipur,2,34.0,8.6,76.9,17.5,9.1,60.3
+sikkim__east_district,Sikkim,East District,0,17.8,14.3,49.8,7.7,38.2,85.0
+sikkim__north_district,Sikkim,North District,0,31.8,4.5,53.5,3.4,44.1,83.8
+sikkim__south_district,Sikkim,South District,0,24.8,8.0,56.5,4.6,34.8,91.7
+sikkim__west_district,Sikkim,West District,0,25.2,21.1,67.1,3.0,24.5,88.9
+tamil_nadu__ariyalur,Tamil Nadu,Ariyalur,2,25.3,15.1,62.0,15.6,33.3,54.6
+tamil_nadu__chennai,Tamil Nadu,Chennai,0,20.4,18.3,55.3,7.4,41.9,90.4
+tamil_nadu__coimbatore,Tamil Nadu,Coimbatore,0,23.0,7.0,37.8,10.1,50.0,78.5
+tamil_nadu__cuddalore,Tamil Nadu,Cuddalore,0,20.2,13.9,64.8,14.8,35.1,61.3
+tamil_nadu__dharmapuri,Tamil Nadu,Dharmapuri,0,28.7,16.9,54.2,12.9,33.4,72.4
+tamil_nadu__dindigul,Tamil Nadu,Dindigul,0,27.1,21.1,50.2,12.9,38.5,61.0
+tamil_nadu__erode,Tamil Nadu,Erode,0,19.4,20.9,46.5,11.4,37.1,67.6
+tamil_nadu__kancheepuram,Tamil Nadu,Kancheepuram,0,20.6,15.7,68.8,12.6,46.4,75.9
+tamil_nadu__kanniyakumari,Tamil Nadu,Kanniyakumari,0,17.3,11.4,39.1,5.9,53.0,96.2
+tamil_nadu__karur,Tamil Nadu,Karur,2,33.6,18.4,73.2,17.9,34.7,63.6
+tamil_nadu__krishnagiri,Tamil Nadu,Krishnagiri,0,29.0,10.4,46.5,11.7,34.5,75.9
+tamil_nadu__madurai,Tamil Nadu,Madurai,0,32.4,9.5,54.3,12.2,40.8,80.1
+tamil_nadu__nagapattinam,Tamil Nadu,Nagapattinam,2,32.3,12.5,60.9,19.4,31.9,69.6
+tamil_nadu__namakkal,Tamil Nadu,Namakkal,0,25.2,10.3,67.9,9.4,43.2,75.2
+tamil_nadu__perambalur,Tamil Nadu,Perambalur,2,29.1,15.9,69.2,18.0,32.9,57.4
+tamil_nadu__pudukkottai,Tamil Nadu,Pudukkottai,2,32.2,9.5,71.1,20.3,32.0,55.2
+tamil_nadu__ramanathapuram,Tamil Nadu,Ramanathapuram,0,26.4,17.7,57.2,15.7,34.1,78.6
+tamil_nadu__salem,Tamil Nadu,Salem,0,23.6,10.1,51.3,10.1,40.3,64.5
+tamil_nadu__sivaganga,Tamil Nadu,Sivaganga,0,27.6,22.8,56.4,12.7,33.4,74.4
+tamil_nadu__thanjavur,Tamil Nadu,Thanjavur,0,19.6,8.3,64.8,12.7,42.8,79.6
+tamil_nadu__the_nilgiris,Tamil Nadu,The Nilgiris,0,26.7,17.3,45.9,10.8,39.5,83.6
+tamil_nadu__theni,Tamil Nadu,Theni,0,20.2,15.5,46.8,10.3,45.2,74.4
+tamil_nadu__thiruvallur,Tamil Nadu,Thiruvallur,0,18.1,17.0,58.4,10.5,48.6,75.6
+tamil_nadu__thiruvarur,Tamil Nadu,Thiruvarur,0,19.8,18.4,45.0,15.4,37.2,71.0
+tamil_nadu__thoothukkudi,Tamil Nadu,Thoothukkudi,0,20.3,18.4,55.6,11.9,43.4,79.4
+tamil_nadu__tiruchirappalli,Tamil Nadu,Tiruchirappalli,2,27.6,20.9,82.3,16.7,33.5,67.1
+tamil_nadu__tirunelveli,Tamil Nadu,Tirunelveli,0,29.4,12.0,49.9,13.5,40.2,79.8
+tamil_nadu__tiruppur,Tamil Nadu,Tiruppur,0,21.5,15.3,44.8,9.9,45.0,75.9
+tamil_nadu__tiruvannamalai,Tamil Nadu,Tiruvannamalai,0,30.6,14.8,64.7,12.6,37.8,61.7
+tamil_nadu__vellore,Tamil Nadu,Vellore,0,29.8,13.1,60.9,11.4,45.4,76.2
+tamil_nadu__viluppuram,Tamil Nadu,Viluppuram,2,23.9,12.4,73.4,17.2,37.0,53.8
+tamil_nadu__virudhunagar,Tamil Nadu,Virudhunagar,0,29.2,14.4,58.9,14.1,37.4,59.8
+telangana__adilabad,Telangana,Adilabad,1,45.7,29.5,76.3,26.9,15.7,50.8
+telangana__bhadradri_kothagudem,Telangana,Bhadradri Kothagudem,2,28.4,21.8,69.3,14.9,31.0,75.3
+telangana__hyderabad,Telangana,Hyderabad,0,30.4,17.7,63.6,12.4,51.0,84.4
+telangana__jagitial,Telangana,Jagitial,2,29.9,17.5,59.9,22.5,26.0,76.5
+telangana__jangoan,Telangana,Jangoan,2,33.4,22.9,69.5,18.2,24.1,84.3
+telangana__jayashankar_bhupalapally,Telangana,Jayashankar Bhupalapally,2,32.5,31.8,67.9,17.7,22.4,65.6
+telangana__jogulamba_gadwal,Telangana,Jogulamba Gadwal,1,49.7,17.3,82.4,27.5,21.9,73.7
+telangana__kamareddy,Telangana,Kamareddy,2,33.4,34.5,71.6,21.7,21.0,68.2
+telangana__karimnagar,Telangana,Karimnagar,2,30.3,13.9,70.8,20.6,28.8,78.8
+telangana__khammam,Telangana,Khammam,0,22.2,24.7,60.5,12.8,36.1,84.5
+telangana__komaram_bheem_asifabad,Telangana,Komaram Bheem Asifabad,1,38.1,35.7,70.7,25.7,14.0,54.0
+telangana__mahabubabad,Telangana,Mahabubabad,2,33.0,19.3,81.1,18.6,23.7,68.6
+telangana__mahabubnagar,Telangana,Mahabubnagar,1,42.6,17.8,82.6,24.0,24.0,73.7
+telangana__mancherial,Telangana,Mancherial,2,25.9,22.1,58.7,21.9,24.6,78.1
+telangana__medak,Telangana,Medak,2,36.4,21.3,70.0,25.4,23.3,78.2
+telangana__medchalmalkajgiri,Telangana,MedchalMalkajgiri,0,33.4,12.0,73.8,15.2,41.8,86.2
+telangana__nagarkurnool,Telangana,Nagarkurnool,2,35.1,27.3,75.1,19.1,22.8,73.2
+telangana__nalgonda,Telangana,Nalgonda,2,31.7,29.8,74.5,15.5,28.5,76.4
+telangana__nirmal,Telangana,Nirmal,2,31.7,18.1,65.3,26.9,22.5,63.6
+telangana__nizamabad,Telangana,Nizamabad,2,30.5,26.2,65.3,21.0,27.5,72.5
+telangana__peddapalli,Telangana,Peddapalli,2,27.5,28.8,69.6,16.5,26.1,77.8
+telangana__rajanna_sircilla,Telangana,Rajanna Sircilla,2,22.4,19.4,65.7,18.6,23.8,77.4
+telangana__ranga_reddy,Telangana,Ranga Reddy,0,37.8,13.9,75.8,14.9,40.6,81.1
+telangana__sangareddy,Telangana,Sangareddy,2,32.9,25.0,67.0,20.0,29.4,68.0
+telangana__siddipet,Telangana,Siddipet,2,28.1,19.3,63.5,17.9,26.8,84.1
+telangana__suryapet,Telangana,Suryapet,2,29.1,24.9,76.6,16.0,33.9,77.9
+telangana__vikarabad,Telangana,Vikarabad,2,32.1,20.0,70.0,25.6,25.7,66.7
+telangana__wanaparthy,Telangana,Wanaparthy,2,40.4,15.1,75.3,24.6,23.5,75.9
+telangana__warangal_rural,Telangana,Warangal Rural,2,36.1,19.0,71.5,22.6,26.4,74.3
+telangana__warangal_urban,Telangana,Warangal Urban,2,29.5,29.5,67.0,16.8,32.0,81.2
+telangana__yadadri_bhuvanagiri,Telangana,Yadadri Bhuvanagiri,2,38.3,10.3,65.3,19.4,24.6,81.9
+tripura__dhalai,Tripura,Dhalai,1,45.7,15.9,81.2,15.9,19.1,67.6
+tripura__gomati,Tripura,Gomati,2,22.7,27.6,70.7,14.1,19.6,77.4
+tripura__khowai,Tripura,Khowai,1,47.0,16.6,73.4,18.7,15.4,67.8
+tripura__north_tripura,Tripura,North Tripura,2,26.2,30.0,52.5,18.6,16.8,74.1
+tripura__sepahijala,Tripura,Sepahijala,2,34.5,14.9,72.1,13.9,24.2,75.4
+tripura__south_tripura,Tripura,South Tripura,2,25.5,15.3,59.6,16.8,22.8,68.6
+tripura__unakoti,Tripura,Unakoti,2,31.8,19.3,62.8,26.0,16.6,61.8
+tripura__west_tripura,Tripura,West Tripura,0,30.3,11.7,54.5,13.7,26.8,80.2
+uttar_pradesh__agra,Uttar Pradesh,Agra,2,35.9,16.4,73.0,15.4,25.2,70.8
+uttar_pradesh__aligarh,Uttar Pradesh,Aligarh,2,35.0,10.9,62.6,18.6,29.4,69.4
+uttar_pradesh__ambedkar_nagar,Uttar Pradesh,Ambedkar Nagar,2,31.1,17.8,54.9,26.7,20.3,63.6
+uttar_pradesh__amethi,Uttar Pradesh,Amethi,2,35.8,19.9,52.4,21.0,23.5,60.9
+uttar_pradesh__auraiya,Uttar Pradesh,Auraiya,2,39.7,19.4,64.2,18.8,19.3,74.3
+uttar_pradesh__azamgarh,Uttar Pradesh,Azamgarh,2,33.4,14.4,58.9,22.1,21.5,72.8
+uttar_pradesh__baghpat,Uttar Pradesh,Baghpat,0,25.5,10.3,60.2,14.9,34.5,87.0
+uttar_pradesh__bahraich,Uttar Pradesh,Bahraich,-1,52.1,14.4,71.7,29.9,12.5,44.2
+uttar_pradesh__ballia,Uttar Pradesh,Ballia,1,43.8,21.9,71.6,16.8,16.6,61.7
+uttar_pradesh__balrampur,Uttar Pradesh,Balrampur,1,41.2,24.9,75.4,22.2,14.8,59.7
+uttar_pradesh__banda,Uttar Pradesh,Banda,1,51.0,25.7,82.2,25.7,13.5,59.3
+uttar_pradesh__bara_banki,Uttar Pradesh,Bara Banki,1,41.9,18.1,65.5,26.0,17.1,62.4
+uttar_pradesh__bareilly,Uttar Pradesh,Bareilly,2,45.9,15.4,67.7,18.2,25.0,79.7
+uttar_pradesh__basti,Uttar Pradesh,Basti,2,35.9,24.2,58.4,20.0,16.8,64.2
+uttar_pradesh__bijnor,Uttar Pradesh,Bijnor,0,36.2,9.4,60.9,17.0,28.0,78.2
+uttar_pradesh__budaun,Uttar Pradesh,Budaun,1,51.8,18.2,72.2,19.4,15.2,69.7
+uttar_pradesh__bulandshahr,Uttar Pradesh,Bulandshahr,0,37.6,13.8,64.1,15.8,32.2,81.5
+uttar_pradesh__chandauli,Uttar Pradesh,Chandauli,2,39.5,17.4,64.6,21.4,23.1,66.7
+uttar_pradesh__chitrakoot,Uttar Pradesh,Chitrakoot,1,47.5,24.8,55.3,24.1,14.5,56.7
+uttar_pradesh__deoria,Uttar Pradesh,Deoria,2,36.8,26.5,54.9,16.8,19.3,69.1
+uttar_pradesh__etah,Uttar Pradesh,Etah,1,48.8,15.0,77.4,18.7,20.4,62.7
+uttar_pradesh__etawah,Uttar Pradesh,Etawah,2,38.8,13.9,74.0,16.0,23.7,78.1
+uttar_pradesh__faizabad,Uttar Pradesh,Faizabad,2,30.6,12.4,57.7,20.0,24.5,64.4
+uttar_pradesh__farrukhabad,Uttar Pradesh,Farrukhabad,1,47.8,14.3,77.1,18.3,15.7,72.6
+uttar_pradesh__fatehpur,Uttar Pradesh,Fatehpur,1,51.1,17.8,78.1,24.7,15.8,63.1
+uttar_pradesh__firozabad,Uttar Pradesh,Firozabad,2,46.9,9.5,73.9,18.8,24.3,69.0
+uttar_pradesh__gautam_buddha_nagar,Uttar Pradesh,Gautam Buddha Nagar,0,25.5,12.0,62.9,15.0,34.7,74.0
+uttar_pradesh__ghaziabad,Uttar Pradesh,Ghaziabad,0,28.2,17.1,61.8,11.1,43.7,84.5
+uttar_pradesh__ghazipur,Uttar Pradesh,Ghazipur,1,39.3,25.7,71.6,19.4,14.3,64.1
+uttar_pradesh__gonda,Uttar Pradesh,Gonda,1,45.9,12.1,62.0,24.6,17.5,44.6
+uttar_pradesh__gorakhpur,Uttar Pradesh,Gorakhpur,2,29.6,23.3,67.4,18.0,21.1,69.6
+uttar_pradesh__hamirpur,Uttar Pradesh,Hamirpur,1,48.0,20.6,68.5,22.5,9.3,77.7
+uttar_pradesh__hapur,Uttar Pradesh,Hapur,0,30.2,18.5,69.4,9.4,32.4,85.6
+uttar_pradesh__hardoi,Uttar Pradesh,Hardoi,1,44.5,22.3,76.1,22.9,13.6,55.7
+uttar_pradesh__jalaun,Uttar Pradesh,Jalaun,2,45.1,19.5,55.2,22.2,14.6,80.2
+uttar_pradesh__jaunpur,Uttar Pradesh,Jaunpur,2,40.5,14.8,65.3,17.5,15.7,62.6
+uttar_pradesh__jhansi,Uttar Pradesh,Jhansi,1,40.9,25.2,70.3,18.7,12.6,73.2
+uttar_pradesh__jyotiba_phule_nagar,Uttar Pradesh,Jyotiba Phule Nagar,2,42.2,22.5,69.6,16.0,19.7,78.9
+uttar_pradesh__kannauj,Uttar Pradesh,Kannauj,1,43.0,21.5,79.6,20.5,18.8,70.1
+uttar_pradesh__kanpur_dehat,Uttar Pradesh,Kanpur Dehat,2,44.1,12.5,69.2,17.1,19.6,70.6
+uttar_pradesh__kanpur_nagar,Uttar Pradesh,Kanpur Nagar,2,34.6,21.4,76.3,13.8,25.2,77.5
+uttar_pradesh__kanshiram_nagar,Uttar Pradesh,Kanshiram Nagar,1,45.1,19.3,80.8,17.7,20.7,69.8
+uttar_pradesh__kaushambi,Uttar Pradesh,Kaushambi,1,40.2,18.3,65.5,24.1,17.3,59.6
+uttar_pradesh__kheri,Uttar Pradesh,Kheri,1,47.6,15.8,66.3,30.9,16.4,65.6
+uttar_pradesh__kushinagar,Uttar Pradesh,Kushinagar,2,32.2,24.3,52.8,19.0,20.2,73.1
+uttar_pradesh__lalitpur,Uttar Pradesh,Lalitpur,1,46.6,18.7,56.0,22.4,13.2,64.2
+uttar_pradesh__lucknow,Uttar Pradesh,Lucknow,0,32.1,11.5,52.9,15.7,34.8,80.4
+uttar_pradesh__mahamaya_nagar,Uttar Pradesh,Mahamaya Nagar,2,39.1,12.0,72.1,15.9,23.8,73.3
+uttar_pradesh__mahoba,Uttar Pradesh,Mahoba,2,40.5,21.8,60.5,17.9,19.9,66.7
+uttar_pradesh__mahrajganj,Uttar Pradesh,Mahrajganj,1,42.3,25.0,70.1,28.0,10.6,69.0
+uttar_pradesh__mainpuri,Uttar Pradesh,Mainpuri,2,44.3,14.6,70.4,15.3,21.7,63.1
+uttar_pradesh__mathura,Uttar Pradesh,Mathura,2,31.6,11.0,77.2,18.1,25.4,71.2
+uttar_pradesh__mau,Uttar Pradesh,Mau,2,25.4,21.2,62.7,16.5,20.2,75.1
+uttar_pradesh__meerut,Uttar Pradesh,Meerut,0,32.1,10.2,55.2,12.8,38.5,82.7
+uttar_pradesh__mirzapur,Uttar Pradesh,Mirzapur,2,43.4,12.5,59.8,20.9,22.3,72.3
+uttar_pradesh__moradabad,Uttar Pradesh,Moradabad,2,34.7,19.1,67.6,13.4,17.0,79.0
+uttar_pradesh__muzaffarnagar,Uttar Pradesh,Muzaffarnagar,2,29.8,20.7,65.4,11.1,28.1,80.1
+uttar_pradesh__pilibhit,Uttar Pradesh,Pilibhit,2,38.9,20.1,57.3,16.4,21.4,76.8
+uttar_pradesh__pratapgarh,Uttar Pradesh,Pratapgarh,2,35.5,10.0,58.0,19.6,25.0,52.0
+uttar_pradesh__prayagraj,Uttar Pradesh,Prayagraj,2,37.9,15.1,50.5,17.3,25.5,59.5
+uttar_pradesh__rae_bareli,Uttar Pradesh,Rae Bareli,1,47.0,13.0,76.4,18.5,18.7,55.0
+uttar_pradesh__rampur,Uttar Pradesh,Rampur,2,40.4,17.6,69.6,13.6,20.6,79.0
+uttar_pradesh__saharanpur,Uttar Pradesh,Saharanpur,2,28.8,22.0,68.1,12.8,16.4,83.8
+uttar_pradesh__sambhal,Uttar Pradesh,Sambhal,1,51.6,14.1,69.8,16.1,19.6,72.8
+uttar_pradesh__sant_kabir_nagar,Uttar Pradesh,Sant Kabir Nagar,1,42.3,19.0,71.6,19.3,15.9,65.1
+uttar_pradesh__sant_ravidas_nagar_bhadohi,Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),2,42.7,9.1,59.2,15.8,26.5,68.8
+uttar_pradesh__shahjahanpur,Uttar Pradesh,Shahjahanpur,1,44.5,17.0,75.4,17.8,17.2,69.2
+uttar_pradesh__shamli,Uttar Pradesh,Shamli,2,28.6,24.3,65.2,9.8,22.6,83.3
+uttar_pradesh__shrawasti,Uttar Pradesh,Shrawasti,1,50.9,20.3,61.2,22.8,13.7,58.1
+uttar_pradesh__siddharthnagar,Uttar Pradesh,Siddharthnagar,1,37.2,24.8,75.8,25.8,12.9,42.8
+uttar_pradesh__sitapur,Uttar Pradesh,Sitapur,1,47.8,18.2,66.4,30.1,15.4,52.5
+uttar_pradesh__sonbhadra,Uttar Pradesh,Sonbhadra,2,38.3,26.8,63.0,20.9,15.3,70.6
+uttar_pradesh__sultanpur,Uttar Pradesh,Sultanpur,2,33.4,10.7,62.3,20.8,22.9,65.1
+uttar_pradesh__unnao,Uttar Pradesh,Unnao,1,39.2,12.1,76.0,22.6,20.6,60.3
+uttar_pradesh__varanasi,Uttar Pradesh,Varanasi,2,37.4,21.0,65.2,15.7,22.6,83.2
+uttarakhand__almora,Uttarakhand,Almora,0,26.0,17.0,57.7,15.6,19.5,89.2
+uttarakhand__bageshwar,Uttarakhand,Bageshwar,0,23.6,7.7,43.7,17.2,17.6,88.5
+uttarakhand__chamoli,Uttarakhand,Chamoli,0,34.1,16.2,65.5,9.6,24.2,87.6
+uttarakhand__champawat,Uttarakhand,Champawat,0,24.9,12.4,43.1,14.6,17.9,82.7
+uttarakhand__dehradun,Uttarakhand,Dehradun,0,20.9,10.1,59.5,13.1,39.8,83.9
+uttarakhand__haridwar,Uttarakhand,Haridwar,2,31.1,16.4,63.1,15.9,29.8,69.8
+uttarakhand__nainital,Uttarakhand,Nainital,0,23.2,14.0,59.8,12.7,33.3,82.4
+uttarakhand__pauri_garhwal,Uttarakhand,Pauri Garhwal,0,30.0,12.0,57.2,16.1,21.0,83.3
+uttarakhand__pithoragarh,Uttarakhand,Pithoragarh,0,25.6,12.4,36.2,11.5,21.8,84.5
+uttarakhand__rudraprayag,Uttarakhand,Rudraprayag,0,25.2,8.0,52.4,8.8,25.3,86.8
+uttarakhand__tehri_garhwal,Uttarakhand,Tehri Garhwal,0,29.3,12.8,61.7,12.7,20.9,84.6
+uttarakhand__udham_singh_nagar,Uttarakhand,Udham Singh Nagar,0,26.8,12.4,60.8,14.1,35.4,70.9
+uttarakhand__uttarkashi,Uttarakhand,Uttarkashi,2,34.1,10.6,73.6,12.9,21.5,75.7
+west_bengal__bankura,West Bengal,Bankura,1,30.3,26.0,67.1,28.0,13.0,49.2
+west_bengal__birbhum,West Bengal,Birbhum,1,37.0,25.5,76.5,20.5,13.4,55.0
+west_bengal__dakshin_dinajpur,West Bengal,Dakshin Dinajpur,2,31.9,22.8,72.5,14.9,20.2,79.0
+west_bengal__darjeeling,West Bengal,Darjeeling,2,34.3,20.6,68.1,11.8,28.3,83.0
+west_bengal__haora,West Bengal,Haora,2,27.5,21.3,67.7,10.3,22.8,72.9
+west_bengal__hugli,West Bengal,Hugli,2,28.9,20.0,67.9,14.1,34.6,76.2
+west_bengal__jalpaiguri,West Bengal,Jalpaiguri,2,28.9,18.3,67.4,15.8,16.7,73.2
+west_bengal__koch_bihar,West Bengal,Koch Bihar,2,28.7,16.8,66.4,18.1,16.5,75.7
+west_bengal__kolkata,West Bengal,Kolkata,2,29.6,29.3,72.3,6.6,29.0,60.9
+west_bengal__maldah,West Bengal,Maldah,2,40.5,20.0,71.0,15.7,22.0,62.0
+west_bengal__murshidabad,West Bengal,Murshidabad,2,39.8,16.3,72.1,19.9,25.2,69.7
+west_bengal__nadia,West Bengal,Nadia,0,26.1,17.6,63.6,8.3,28.6,78.4
+west_bengal__north_twenty_four_parganas,West Bengal,North Twenty Four Parganas,0,32.4,13.3,57.9,6.5,26.4,80.4
+west_bengal__paschim_barddhaman,West Bengal,Paschim Barddhaman,2,39.7,25.5,74.7,18.4,20.4,71.5
+west_bengal__paschim_medinipur,West Bengal,Paschim Medinipur,2,31.1,30.3,66.0,18.9,19.1,58.3
+west_bengal__purba_barddhaman,West Bengal,Purba Barddhaman,2,32.7,21.1,71.5,16.3,23.9,64.2
+west_bengal__purba_medinipur,West Bengal,Purba Medinipur,2,25.8,15.5,67.5,16.5,27.4,69.8
+west_bengal__puruliya,West Bengal,Puruliya,1,36.9,29.4,77.9,33.7,9.6,29.2
+west_bengal__south_twenty_four_parganas,West Bengal,South Twenty Four Parganas,2,36.7,21.2,70.4,9.9,21.2,70.1
+west_bengal__uttar_dinajpur,West Bengal,Uttar Dinajpur,1,44.8,16.0,77.2,16.5,14.6,63.8

@@ -1,0 +1,8 @@
+# PoshanAI – Data & Clinical Limitations
+
+1. **No Clinical Diagnosis:** All indicators and ML outputs represent population-level statistical estimates for community programme planning—never individual medical diagnoses or supplement prescriptions.
+2. **Geographic Granularity Boundary:** Lab-tested micronutrient biomarkers (Iron ferritin, Vitamin A, D, Zinc, B12, Folate, Urinary Iodine) exist only at the **State** level (CNNS 2016–18). They are displayed as state-level context on district pages and never interpolated to districts.
+3. **Age Cohort Separation in CNNS:** Anaemia, Iron, and CRP values come from CNNS Table 6.4 (**5–9 years**), while Vitamin A, D, Zinc, B12, Folate, and Iodine come from Tables 7.4/7.10/7.16 (**1–4 years**).
+4. **Anaemia Measurement Difference:** NFHS-5 uses capillary finger-prick blood (HemoCue), whereas CNNS uses venous whole blood; values are not directly comparable across the two surveys.
+5. **Suppressed & Missing Values (Fake-Zero Remediation):** In the community-compiled NFHS-5 district CSV, suppressed `<25` sample cells (`*`) were encoded as `0.0`. PoshanAI restores biologically/demographically impossible `0.0` entries back to `null` (alongside CNNS suppressed values for Nagaland and Rajasthan) so unavailable districts render in **grey** on maps and never distort ML training.
+6. **Low-Sample NFHS-5 Caveat:** District estimates originally printed in parentheses `(25–49 unweighted cases)` are flagged via `has_low_sample_caveat = true`.

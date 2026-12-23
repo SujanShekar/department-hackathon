@@ -1,0 +1,321 @@
+{
+  "trained_at_utc": "2026-12-23T08:33:39.421313+00:00",
+  "dataset": "NFHS-5 District Fact Sheets (2019-21)",
+  "regression": {
+    "selected_algorithm": "ExtraTrees",
+    "target": "child_stunting_pct",
+    "unit": "% of children under 5 years",
+    "split_strategy": "Quantile-Stratified 80/20 District Split + 5-Fold District & GroupKFold State CV",
+    "metrics": {
+      "rmse": 5.803,
+      "mae": 4.62,
+      "r2": 0.432,
+      "cv5_district_r2": 0.44,
+      "cv5_unseen_state_r2": 0.247
+    },
+    "all_candidates": {
+      "RidgeCV": {
+        "rmse": 5.976,
+        "mae": 4.807,
+        "r2": 0.398,
+        "cv5_district_r2": 0.382,
+        "cv5_unseen_state_r2": 0.296
+      },
+      "RandomForest": {
+        "rmse": 5.857,
+        "mae": 4.641,
+        "r2": 0.422,
+        "cv5_district_r2": 0.432,
+        "cv5_unseen_state_r2": 0.224
+      },
+      "ExtraTrees": {
+        "rmse": 5.803,
+        "mae": 4.62,
+        "r2": 0.432,
+        "cv5_district_r2": 0.44,
+        "cv5_unseen_state_r2": 0.247
+      },
+      "GradientBoosting": {
+        "rmse": 5.957,
+        "mae": 4.724,
+        "r2": 0.402,
+        "cv5_district_r2": 0.415,
+        "cv5_unseen_state_r2": 0.213
+      }
+    },
+    "feature_importance": {
+      "women_10plus_schooling_pct": 0.2533,
+      "improved_sanitation_pct": 0.1736,
+      "women_married_before_18_pct": 0.0973,
+      "clean_cooking_fuel_pct": 0.0828,
+      "iodized_salt_pct": 0.0722,
+      "mothers_4plus_anc_pct": 0.0721,
+      "adequate_diet_children_pct": 0.0572,
+      "mothers_ifa_100days_pct": 0.057,
+      "child_diarrhoea_pct": 0.0462,
+      "exclusive_breastfeeding_pct": 0.0459,
+      "child_ari_pct": 0.0426
+    },
+    "features": [
+      "adequate_diet_children_pct",
+      "exclusive_breastfeeding_pct",
+      "iodized_salt_pct",
+      "mothers_ifa_100days_pct",
+      "mothers_4plus_anc_pct",
+      "women_10plus_schooling_pct",
+      "women_married_before_18_pct",
+      "improved_sanitation_pct",
+      "clean_cooking_fuel_pct",
+      "child_diarrhoea_pct",
+      "child_ari_pct"
+    ],
+    "feature_medians": {
+      "adequate_diet_children_pct": 10.8,
+      "exclusive_breastfeeding_pct": 67.0,
+      "iodized_salt_pct": 97.0,
+      "mothers_ifa_100days_pct": 48.45,
+      "mothers_4plus_anc_pct": 63.1,
+      "women_10plus_schooling_pct": 38.7,
+      "women_married_before_18_pct": 19.3,
+      "improved_sanitation_pct": 73.25,
+      "clean_cooking_fuel_pct": 49.4,
+      "child_diarrhoea_pct": 5.6,
+      "child_ari_pct": 2.1
+    }
+  },
+  "classification": {
+    "selected_algorithm": "RandomForest",
+    "reference_standard": "WHO-UNICEF TEAM (2018) Public Health Prevalence Thresholds for Child Stunting (<5 yrs)",
+    "population_group": "Children under 5 years (0-59 months)",
+    "metrics": {
+      "macro_f1": 0.576,
+      "macro_precision": 0.575,
+      "macro_recall": 0.584
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Low-to-Medium (<20%)",
+        "High (20-29.9%)",
+        "Very High (>=30%)"
+      ],
+      "matrix": [
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          3,
+          31,
+          12
+        ],
+        [
+          1,
+          22,
+          67
+        ]
+      ]
+    },
+    "all_candidates": {
+      "LogisticRegression": {
+        "macro_f1": 0.488,
+        "macro_precision": 0.495,
+        "macro_recall": 0.56
+      },
+      "RandomForest": {
+        "macro_f1": 0.576,
+        "macro_precision": 0.575,
+        "macro_recall": 0.584
+      },
+      "ExtraTrees": {
+        "macro_f1": 0.479,
+        "macro_precision": 0.478,
+        "macro_recall": 0.484
+      },
+      "GradientBoosting": {
+        "macro_f1": 0.463,
+        "macro_precision": 0.456,
+        "macro_recall": 0.47
+      }
+    },
+    "features": [
+      "adequate_diet_children_pct",
+      "exclusive_breastfeeding_pct",
+      "iodized_salt_pct",
+      "mothers_ifa_100days_pct",
+      "mothers_4plus_anc_pct",
+      "women_10plus_schooling_pct",
+      "women_married_before_18_pct",
+      "improved_sanitation_pct",
+      "clean_cooking_fuel_pct",
+      "child_diarrhoea_pct",
+      "child_ari_pct"
+    ]
+  },
+  "clustering": {
+    "n_clusters": 3,
+    "pca_variance_retained_pct": 79.5,
+    "inlier_silhouette_score": 0.2962,
+    "silhouette_by_k": {
+      "3": 0.2962,
+      "4": 0.2888,
+      "5": 0.2729
+    },
+    "outlier_count": 43,
+    "outlier_percentage": 6.09,
+    "profiles": [
+      {
+        "cluster_id": -1,
+        "label": "Atypical / Priority Manual Review (Outliers)",
+        "is_outlier_group": true,
+        "district_count": 43,
+        "sample_districts": [
+          {
+            "state": "Andaman & Nicobar Island",
+            "district": "North & Middle Andaman"
+          },
+          {
+            "state": "Arunachal Pradesh",
+            "district": "Longding"
+          },
+          {
+            "state": "Arunachal Pradesh",
+            "district": "Siang"
+          },
+          {
+            "state": "Arunachal Pradesh",
+            "district": "Tawang"
+          },
+          {
+            "state": "Assam",
+            "district": "Karimganj"
+          }
+        ],
+        "mean_indicators": {
+          "child_stunting_pct": 35.51,
+          "child_wasting_pct": 21.03,
+          "child_anaemia_pct": 54.32,
+          "women_bmi_below_normal_pct": 15.94,
+          "women_overweight_obese_pct": 17.82,
+          "improved_sanitation_pct": 76.05
+        }
+      },
+      {
+        "cluster_id": 0,
+        "label": "Nutrition Pattern Group 1",
+        "is_outlier_group": false,
+        "district_count": 210,
+        "sample_districts": [
+          {
+            "state": "Andaman & Nicobar Island",
+            "district": "Nicobar"
+          },
+          {
+            "state": "Andaman & Nicobar Island",
+            "district": "South Andaman"
+          },
+          {
+            "state": "Andhra Pradesh",
+            "district": "Chittoor"
+          },
+          {
+            "state": "Andhra Pradesh",
+            "district": "East Godavari"
+          },
+          {
+            "state": "Andhra Pradesh",
+            "district": "Guntur"
+          }
+        ],
+        "mean_indicators": {
+          "child_stunting_pct": 26.72,
+          "child_wasting_pct": 13.36,
+          "child_anaemia_pct": 58.63,
+          "women_bmi_below_normal_pct": 11.07,
+          "women_overweight_obese_pct": 34.06,
+          "improved_sanitation_pct": 83.09
+        }
+      },
+      {
+        "cluster_id": 1,
+        "label": "Nutrition Pattern Group 2",
+        "is_outlier_group": false,
+        "district_count": 185,
+        "sample_districts": [
+          {
+            "state": "Assam",
+            "district": "Biswanath"
+          },
+          {
+            "state": "Assam",
+            "district": "Charaideo"
+          },
+          {
+            "state": "Assam",
+            "district": "Darrang"
+          },
+          {
+            "state": "Assam",
+            "district": "Dhubri"
+          },
+          {
+            "state": "Assam",
+            "district": "Hailakandi"
+          }
+        ],
+        "mean_indicators": {
+          "child_stunting_pct": 41.86,
+          "child_wasting_pct": 21.96,
+          "child_anaemia_pct": 72.49,
+          "women_bmi_below_normal_pct": 25.0,
+          "women_overweight_obese_pct": 14.18,
+          "improved_sanitation_pct": 57.27
+        }
+      },
+      {
+        "cluster_id": 2,
+        "label": "Nutrition Pattern Group 3",
+        "is_outlier_group": false,
+        "district_count": 268,
+        "sample_districts": [
+          {
+            "state": "Andhra Pradesh",
+            "district": "Anantapur"
+          },
+          {
+            "state": "Andhra Pradesh",
+            "district": "Kurnool"
+          },
+          {
+            "state": "Andhra Pradesh",
+            "district": "Visakhapatnam"
+          },
+          {
+            "state": "Andhra Pradesh",
+            "district": "Vizianagaram"
+          },
+          {
+            "state": "Assam",
+            "district": "Baksa"
+          }
+        ],
+        "mean_indicators": {
+          "child_stunting_pct": 32.71,
+          "child_wasting_pct": 19.83,
+          "child_anaemia_pct": 68.67,
+          "women_bmi_below_normal_pct": 18.62,
+          "women_overweight_obese_pct": 21.42,
+          "improved_sanitation_pct": 72.69
+        }
+      }
+    ],
+    "features": [
+      "child_stunting_pct",
+      "child_wasting_pct",
+      "child_anaemia_pct",
+      "women_bmi_below_normal_pct",
+      "women_overweight_obese_pct",
+      "improved_sanitation_pct"
+    ]
+  }
+}
